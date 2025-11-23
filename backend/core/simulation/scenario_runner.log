@@ -1,0 +1,2171 @@
+2025-09-13 13:15:40,074 - __main__ - INFO - ============================================================
+2025-09-13 13:15:40,087 - __main__ - INFO - ============================================================
+2025-09-13 13:16:14,531 - __main__ - INFO - ============================================================
+2025-09-13 13:16:14,533 - __main__ - INFO - ============================================================
+2025-09-13 13:25:52,241 - __main__ - INFO - LLM Enabled: False
+2025-09-13 13:25:52,241 - __main__ - INFO - Running initial diagnostics...
+2025-09-13 13:25:52,241 - __main__ - INFO - Running data loader diagnostics...
+2025-09-13 13:25:54,321 - __main__ - INFO - API is healthy and running
+2025-09-13 13:25:54,321 - __main__ - INFO - API connectivity: GOOD
+2025-09-13 13:25:54,751 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 13:25:54,751 - __main__ - INFO - Data loader: HEALTHY
+2025-09-13 13:25:54,751 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-13 13:25:54,751 - __main__ - INFO - ============================================================
+2025-09-13 13:25:54,753 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-13 13:25:54,753 - __main__ - INFO - ============================================================
+2025-09-13 13:25:54,753 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-13 13:25:54,753 - __main__ - INFO - Running data loader diagnostics...
+2025-09-13 13:25:54,755 - __main__ - INFO - API is healthy and running
+2025-09-13 13:25:54,755 - __main__ - INFO - API connectivity: GOOD
+2025-09-13 13:25:54,819 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 13:25:54,819 - __main__ - INFO - Data loader: HEALTHY
+2025-09-13 13:25:54,819 - __main__ - INFO - 
+Checking system status...
+2025-09-13 13:25:54,822 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-13 13:25:54,822 - __main__ - INFO - 
+========================================
+2025-09-13 13:25:54,822 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-13 13:25:54,822 - __main__ - INFO - ========================================
+2025-09-13 13:25:54,822 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-13 13:25:54,885 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 13:25:54,953 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 13:25:54,953 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-13 13:25:54,964 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-13 13:25:54,964 - __main__ - ERROR - Response: {"detail":"Data loader initialization failed"}
+2025-09-13 13:25:54,964 - __main__ - INFO - 
+============================================================
+2025-09-13 13:25:54,966 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-13 13:25:54,966 - __main__ - INFO - ============================================================
+2025-09-13 13:25:54,966 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-13 13:25:54,966 - __main__ - INFO - 
+Test suite completed!
+2025-09-13 13:25:54,966 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-13 13:37:00,479 - __main__ - INFO - LLM Enabled: False
+2025-09-13 13:37:00,479 - __main__ - INFO - Running initial diagnostics...
+2025-09-13 13:37:00,479 - __main__ - INFO - Running data loader diagnostics...
+2025-09-13 13:37:02,545 - __main__ - INFO - API is healthy and running
+2025-09-13 13:37:02,545 - __main__ - INFO - API connectivity: GOOD
+2025-09-13 13:37:02,969 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 13:37:02,969 - __main__ - INFO - Data loader: HEALTHY
+2025-09-13 13:37:02,969 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-13 13:37:02,969 - __main__ - INFO - ============================================================
+2025-09-13 13:37:02,969 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-13 13:37:02,969 - __main__ - INFO - ============================================================
+2025-09-13 13:37:02,974 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-13 13:37:02,974 - __main__ - INFO - Running data loader diagnostics...
+2025-09-13 13:37:02,976 - __main__ - INFO - API is healthy and running
+2025-09-13 13:37:02,976 - __main__ - INFO - API connectivity: GOOD
+2025-09-13 13:37:03,040 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 13:37:03,040 - __main__ - INFO - Data loader: HEALTHY
+2025-09-13 13:37:03,040 - __main__ - INFO - 
+Checking system status...
+2025-09-13 13:37:03,040 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-13 13:37:03,040 - __main__ - INFO - 
+========================================
+2025-09-13 13:37:03,040 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-13 13:37:03,040 - __main__ - INFO - ========================================
+2025-09-13 13:37:03,045 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-13 13:37:03,107 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 13:37:03,165 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 13:37:03,165 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-13 13:37:03,175 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-13 13:37:03,176 - __main__ - ERROR - Response: {"detail":"Data loader initialization failed"}
+2025-09-13 13:37:03,176 - __main__ - INFO - 
+============================================================
+2025-09-13 13:37:03,176 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-13 13:37:03,176 - __main__ - INFO - ============================================================
+2025-09-13 13:37:03,176 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-13 13:37:03,176 - __main__ - INFO - 
+Test suite completed!
+2025-09-13 13:37:03,176 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-13 13:37:33,713 - __main__ - INFO - LLM Enabled: False
+2025-09-13 13:37:33,713 - __main__ - INFO - Running initial diagnostics...
+2025-09-13 13:37:33,713 - __main__ - INFO - Running data loader diagnostics...
+2025-09-13 13:37:35,771 - __main__ - INFO - API is healthy and running
+2025-09-13 13:37:35,771 - __main__ - INFO - API connectivity: GOOD
+2025-09-13 13:37:36,153 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 13:37:36,153 - __main__ - INFO - Data loader: HEALTHY
+2025-09-13 13:37:36,153 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-13 13:37:36,153 - __main__ - INFO - ============================================================
+2025-09-13 13:37:36,153 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-13 13:37:36,153 - __main__ - INFO - ============================================================
+2025-09-13 13:37:36,153 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-13 13:37:36,153 - __main__ - INFO - Running data loader diagnostics...
+2025-09-13 13:37:36,153 - __main__ - INFO - API is healthy and running
+2025-09-13 13:37:36,153 - __main__ - INFO - API connectivity: GOOD
+2025-09-13 13:37:36,215 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 13:37:36,215 - __main__ - INFO - Data loader: HEALTHY
+2025-09-13 13:37:36,215 - __main__ - INFO - 
+Checking system status...
+2025-09-13 13:37:36,233 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-13 13:37:36,233 - __main__ - INFO - 
+========================================
+2025-09-13 13:37:36,233 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-13 13:37:36,233 - __main__ - INFO - ========================================
+2025-09-13 13:37:36,233 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-13 13:37:36,291 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 13:37:36,357 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 13:37:36,778 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-13 13:37:36,797 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-13 13:37:36,797 - __main__ - ERROR - Response: {"detail":"Data loader initialization failed"}
+2025-09-13 13:37:36,797 - __main__ - INFO - 
+============================================================
+2025-09-13 13:37:36,797 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-13 13:37:36,797 - __main__ - INFO - ============================================================
+2025-09-13 13:37:36,798 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-13 13:37:36,798 - __main__ - INFO - 
+Test suite completed!
+2025-09-13 13:37:36,798 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-13 14:02:58,609 - __main__ - INFO - LLM Enabled: False
+2025-09-13 14:02:58,609 - __main__ - INFO - Running initial diagnostics...
+2025-09-13 14:02:58,609 - __main__ - INFO - Running data loader diagnostics...
+2025-09-13 14:03:00,680 - __main__ - INFO - API is healthy and running
+2025-09-13 14:03:00,680 - __main__ - INFO - API connectivity: GOOD
+2025-09-13 14:03:01,107 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 14:03:01,107 - __main__ - INFO - Data loader: HEALTHY
+2025-09-13 14:03:01,107 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-13 14:03:01,108 - __main__ - INFO - ============================================================
+2025-09-13 14:03:01,108 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-13 14:03:01,108 - __main__ - INFO - ============================================================
+2025-09-13 14:03:01,108 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-13 14:03:01,108 - __main__ - INFO - Running data loader diagnostics...
+2025-09-13 14:03:01,110 - __main__ - INFO - API is healthy and running
+2025-09-13 14:03:01,110 - __main__ - INFO - API connectivity: GOOD
+2025-09-13 14:03:01,194 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 14:03:01,194 - __main__ - INFO - Data loader: HEALTHY
+2025-09-13 14:03:01,194 - __main__ - INFO - 
+Checking system status...
+2025-09-13 14:03:01,198 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-13 14:03:01,198 - __main__ - INFO - 
+========================================
+2025-09-13 14:03:01,199 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-13 14:03:01,199 - __main__ - INFO - ========================================
+2025-09-13 14:03:01,199 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-13 14:03:01,280 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 14:03:01,352 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-13 14:03:01,352 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-13 14:03:01,358 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-13 14:03:01,359 - __main__ - ERROR - Response: {"detail":"Data loader initialization failed"}
+2025-09-13 14:03:01,359 - __main__ - INFO - 
+============================================================
+2025-09-13 14:03:01,359 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-13 14:03:01,359 - __main__ - INFO - ============================================================
+2025-09-13 14:03:01,359 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-13 14:03:01,359 - __main__ - INFO - 
+Test suite completed!
+2025-09-13 14:03:01,359 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 18:52:49,727 - __main__ - INFO - LLM Enabled: False
+2025-09-16 18:52:49,728 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 18:52:49,728 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 18:52:53,818 - __main__ - ERROR - Failed to connect to API: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000018259325AF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-09-16 18:52:53,818 - __main__ - ERROR - API connectivity: FAILED
+2025-09-16 18:52:53,818 - __main__ - ERROR - Cannot run tests due to data loader issues. Please fix the data loader first.
+2025-09-16 18:52:53,818 - __main__ - ERROR - Suggested fixes:
+2025-09-16 18:52:53,818 - __main__ - ERROR -    • Check if the API server is running
+2025-09-16 18:57:23,839 - __main__ - INFO - LLM Enabled: False
+2025-09-16 18:57:23,839 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 18:57:23,839 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 18:57:25,890 - __main__ - INFO - API is healthy and running
+2025-09-16 18:57:25,891 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 18:57:26,721 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 18:57:26,721 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 18:57:26,723 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 18:57:26,723 - __main__ - INFO - ============================================================
+2025-09-16 18:57:26,723 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 18:57:26,723 - __main__ - INFO - ============================================================
+2025-09-16 18:57:26,723 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 18:57:26,723 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 18:57:26,725 - __main__ - INFO - API is healthy and running
+2025-09-16 18:57:26,726 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 18:57:26,791 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 18:57:26,791 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 18:57:26,791 - __main__ - INFO - 
+Checking system status...
+2025-09-16 18:57:26,791 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 18:57:26,795 - __main__ - INFO - 
+========================================
+2025-09-16 18:57:26,795 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 18:57:26,795 - __main__ - INFO - ========================================
+2025-09-16 18:57:26,795 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 18:57:26,845 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 18:57:26,923 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 18:57:26,923 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-16 18:57:26,929 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-16 18:57:26,930 - __main__ - ERROR - Response: {"detail":"Data loader initialization failed"}
+2025-09-16 18:57:26,930 - __main__ - INFO - 
+============================================================
+2025-09-16 18:57:26,930 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 18:57:26,930 - __main__ - INFO - ============================================================
+2025-09-16 18:57:26,930 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-16 18:57:26,930 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 18:57:26,931 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 19:26:50,424 - __main__ - INFO - LLM Enabled: False
+2025-09-16 19:26:50,425 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 19:26:50,425 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 19:26:52,474 - __main__ - INFO - API is healthy and running
+2025-09-16 19:26:52,474 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 19:26:52,949 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:26:52,950 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 19:26:52,950 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 19:26:52,950 - __main__ - INFO - ============================================================
+2025-09-16 19:26:52,950 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 19:26:52,950 - __main__ - INFO - ============================================================
+2025-09-16 19:26:52,950 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 19:26:52,950 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 19:26:52,952 - __main__ - INFO - API is healthy and running
+2025-09-16 19:26:52,952 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 19:26:53,014 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:26:53,014 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 19:26:53,014 - __main__ - INFO - 
+Checking system status...
+2025-09-16 19:26:53,016 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 19:26:53,016 - __main__ - INFO - 
+========================================
+2025-09-16 19:26:53,017 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 19:26:53,017 - __main__ - INFO - ========================================
+2025-09-16 19:26:53,017 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 19:26:53,082 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:26:53,144 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:26:53,145 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-16 19:26:53,151 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-16 19:26:53,152 - __main__ - ERROR - Response: {"detail":"Data loader initialization failed"}
+2025-09-16 19:26:53,152 - __main__ - INFO - 
+============================================================
+2025-09-16 19:26:53,152 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 19:26:53,152 - __main__ - INFO - ============================================================
+2025-09-16 19:26:53,152 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-16 19:26:53,152 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 19:26:53,153 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 19:40:42,577 - __main__ - INFO - LLM Enabled: False
+2025-09-16 19:40:42,577 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 19:40:42,577 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 19:40:44,655 - __main__ - INFO - API is healthy and running
+2025-09-16 19:40:44,655 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 19:40:45,075 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:40:45,075 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 19:40:45,075 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 19:40:45,076 - __main__ - INFO - ============================================================
+2025-09-16 19:40:45,076 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 19:40:45,076 - __main__ - INFO - ============================================================
+2025-09-16 19:40:45,076 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 19:40:45,076 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 19:40:45,078 - __main__ - INFO - API is healthy and running
+2025-09-16 19:40:45,079 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 19:40:45,143 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:40:45,143 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 19:40:45,143 - __main__ - INFO - 
+Checking system status...
+2025-09-16 19:40:45,145 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 19:40:45,145 - __main__ - INFO - 
+========================================
+2025-09-16 19:40:45,146 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 19:40:45,146 - __main__ - INFO - ========================================
+2025-09-16 19:40:45,146 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 19:40:45,220 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:40:45,286 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:40:45,287 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-16 19:40:49,394 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-16 19:40:49,395 - __main__ - ERROR - Response: {"detail":"Data loader initialization failed"}
+2025-09-16 19:40:49,395 - __main__ - INFO - 
+============================================================
+2025-09-16 19:40:49,395 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 19:40:49,395 - __main__ - INFO - ============================================================
+2025-09-16 19:40:49,395 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-16 19:40:49,396 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 19:40:49,396 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 19:47:34,335 - __main__ - INFO - LLM Enabled: False
+2025-09-16 19:47:34,335 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 19:47:34,336 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 19:47:36,390 - __main__ - INFO - API is healthy and running
+2025-09-16 19:47:36,390 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 19:47:36,809 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:47:36,810 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 19:47:36,810 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 19:47:36,810 - __main__ - INFO - ============================================================
+2025-09-16 19:47:36,811 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 19:47:36,811 - __main__ - INFO - ============================================================
+2025-09-16 19:47:36,811 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 19:47:36,811 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 19:47:36,812 - __main__ - INFO - API is healthy and running
+2025-09-16 19:47:36,813 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 19:47:36,875 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:47:36,876 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 19:47:36,876 - __main__ - INFO - 
+Checking system status...
+2025-09-16 19:47:36,878 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 19:47:36,878 - __main__ - INFO - 
+========================================
+2025-09-16 19:47:36,878 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 19:47:36,878 - __main__ - INFO - ========================================
+2025-09-16 19:47:36,878 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 19:47:36,946 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:47:37,008 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:47:37,008 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-16 19:47:41,101 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-16 19:47:41,101 - __main__ - ERROR - Response: Internal Server Error
+2025-09-16 19:47:41,102 - __main__ - INFO - 
+============================================================
+2025-09-16 19:47:41,102 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 19:47:41,102 - __main__ - INFO - ============================================================
+2025-09-16 19:47:41,102 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-16 19:47:41,102 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 19:47:41,102 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 19:49:20,853 - __main__ - INFO - LLM Enabled: False
+2025-09-16 19:49:20,853 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 19:49:20,853 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 19:49:22,944 - __main__ - INFO - API is healthy and running
+2025-09-16 19:49:22,944 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 19:49:23,370 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:49:23,371 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 19:49:23,371 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 19:49:23,371 - __main__ - INFO - ============================================================
+2025-09-16 19:49:23,372 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 19:49:23,372 - __main__ - INFO - ============================================================
+2025-09-16 19:49:23,372 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 19:49:23,372 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 19:49:23,374 - __main__ - INFO - API is healthy and running
+2025-09-16 19:49:23,374 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 19:49:23,437 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:49:23,438 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 19:49:23,438 - __main__ - INFO - 
+Checking system status...
+2025-09-16 19:49:23,440 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 19:49:23,440 - __main__ - INFO - 
+========================================
+2025-09-16 19:49:23,440 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 19:49:23,441 - __main__ - INFO - ========================================
+2025-09-16 19:49:23,441 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 19:49:23,504 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:49:23,566 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 19:49:23,566 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-16 19:49:27,651 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-16 19:49:27,651 - __main__ - ERROR - Response: Internal Server Error
+2025-09-16 19:49:27,652 - __main__ - INFO - 
+============================================================
+2025-09-16 19:49:27,652 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 19:49:27,652 - __main__ - INFO - ============================================================
+2025-09-16 19:49:27,652 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-16 19:49:27,652 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 19:49:27,653 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 20:06:02,097 - __main__ - INFO - LLM Enabled: False
+2025-09-16 20:06:02,098 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 20:06:02,098 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 20:06:04,159 - __main__ - INFO - API is healthy and running
+2025-09-16 20:06:04,160 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 20:06:04,580 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 20:06:04,581 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 20:06:04,581 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 20:06:04,581 - __main__ - INFO - ============================================================
+2025-09-16 20:06:04,581 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 20:06:04,581 - __main__ - INFO - ============================================================
+2025-09-16 20:06:04,582 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 20:06:04,582 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 20:06:04,584 - __main__ - INFO - API is healthy and running
+2025-09-16 20:06:04,584 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 20:06:04,646 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 20:06:04,647 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 20:06:04,647 - __main__ - INFO - 
+Checking system status...
+2025-09-16 20:06:04,650 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 20:06:04,650 - __main__ - INFO - 
+========================================
+2025-09-16 20:06:04,650 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 20:06:04,650 - __main__ - INFO - ========================================
+2025-09-16 20:06:04,651 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 20:06:04,713 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 20:06:04,775 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 20:06:04,775 - __main__ - INFO - Sending request with date: 2025-09-01
+2025-09-16 20:06:08,913 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-16 20:06:08,913 - __main__ - ERROR - Response: {"detail":"Failed to fetch train data for date: 2025-09-01. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']"}
+2025-09-16 20:06:08,913 - __main__ - INFO - 
+============================================================
+2025-09-16 20:06:08,914 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 20:06:08,914 - __main__ - INFO - ============================================================
+2025-09-16 20:06:08,914 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-16 20:06:08,914 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 20:06:08,914 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 21:20:33,508 - __main__ - INFO - LLM Enabled: False
+2025-09-16 21:20:33,509 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 21:20:33,509 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 21:20:35,569 - __main__ - INFO - API is healthy and running
+2025-09-16 21:20:35,594 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 21:20:36,065 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 21:20:36,065 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 21:20:36,066 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 21:20:36,066 - __main__ - INFO - ============================================================
+2025-09-16 21:20:36,066 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 21:20:36,066 - __main__ - INFO - ============================================================
+2025-09-16 21:20:36,066 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 21:20:36,066 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 21:20:36,068 - __main__ - INFO - API is healthy and running
+2025-09-16 21:20:36,068 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 21:20:36,131 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 21:20:36,132 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 21:20:36,132 - __main__ - INFO - 
+Checking system status...
+2025-09-16 21:20:36,134 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 21:20:36,134 - __main__ - INFO - 
+========================================
+2025-09-16 21:20:36,134 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 21:20:36,135 - __main__ - INFO - ========================================
+2025-09-16 21:20:36,135 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 21:20:36,198 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 21:20:36,259 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 21:20:36,259 - __main__ - INFO - Sending request with date: 2025-09-01
+2025-09-16 21:20:40,433 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-16 21:20:40,434 - __main__ - ERROR - Response: {"detail":"Failed to fetch train data for date: 2025-09-01. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']"}
+2025-09-16 21:20:40,434 - __main__ - INFO - 
+============================================================
+2025-09-16 21:20:40,434 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 21:20:40,434 - __main__ - INFO - ============================================================
+2025-09-16 21:20:40,434 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-16 21:20:40,435 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 21:20:40,435 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 21:27:15,855 - __main__ - INFO - LLM Enabled: False
+2025-09-16 21:27:15,855 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 21:27:15,856 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 21:27:17,931 - __main__ - INFO - API is healthy and running
+2025-09-16 21:27:17,932 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 21:27:18,357 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 21:27:18,357 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 21:27:18,357 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 21:27:18,357 - __main__ - INFO - ============================================================
+2025-09-16 21:27:18,357 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 21:27:18,357 - __main__ - INFO - ============================================================
+2025-09-16 21:27:18,358 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 21:27:18,358 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 21:27:18,360 - __main__ - INFO - API is healthy and running
+2025-09-16 21:27:18,360 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 21:27:18,427 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 21:27:18,427 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 21:27:18,427 - __main__ - INFO - 
+Checking system status...
+2025-09-16 21:27:18,430 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 21:27:18,430 - __main__ - INFO - 
+========================================
+2025-09-16 21:27:18,430 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 21:27:18,430 - __main__ - INFO - ========================================
+2025-09-16 21:27:18,430 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 21:27:18,497 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 21:27:18,562 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 21:27:18,562 - __main__ - INFO - Sending request with date: 2025-09-01
+2025-09-16 21:27:22,713 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-16 21:27:22,714 - __main__ - ERROR - Response: {"detail":"Failed to fetch train data for date: 2025-09-01. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']"}
+2025-09-16 21:27:22,714 - __main__ - INFO - 
+============================================================
+2025-09-16 21:27:22,714 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 21:27:22,714 - __main__ - INFO - ============================================================
+2025-09-16 21:27:22,714 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-16 21:27:22,715 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 21:27:22,715 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 21:35:27,161 - __main__ - INFO - LLM Enabled: False
+2025-09-16 21:35:27,162 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 21:35:27,162 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 21:35:29,252 - __main__ - INFO - API is healthy and running
+2025-09-16 21:35:29,252 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 21:35:29,673 - __main__ - INFO - Data loader is working. Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']
+2025-09-16 21:35:29,674 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 21:35:29,674 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 21:35:29,674 - __main__ - INFO - ============================================================
+2025-09-16 21:35:29,674 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 21:35:29,674 - __main__ - INFO - ============================================================
+2025-09-16 21:35:29,674 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 21:35:29,674 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 21:35:29,676 - __main__ - INFO - API is healthy and running
+2025-09-16 21:35:29,676 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 21:35:29,745 - __main__ - INFO - Data loader is working. Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']
+2025-09-16 21:35:29,746 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 21:35:29,746 - __main__ - INFO - 
+Checking system status...
+2025-09-16 21:35:29,748 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 21:35:29,748 - __main__ - INFO - 
+========================================
+2025-09-16 21:35:29,748 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 21:35:29,748 - __main__ - INFO - ========================================
+2025-09-16 21:35:29,748 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 21:35:29,818 - __main__ - INFO - Data loader is working. Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']
+2025-09-16 21:35:29,881 - __main__ - INFO - Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']
+2025-09-16 21:35:29,882 - __main__ - INFO - Sending request with date: 2025-01-09
+2025-09-16 21:35:34,047 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-16 21:35:34,047 - __main__ - ERROR - Response: {"detail":"Failed to fetch train data for date: 2025-01-09. Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']"}
+2025-09-16 21:35:34,047 - __main__ - INFO - 
+============================================================
+2025-09-16 21:35:34,047 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 21:35:34,048 - __main__ - INFO - ============================================================
+2025-09-16 21:35:34,048 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-16 21:35:34,048 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 21:35:34,048 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 21:41:16,611 - __main__ - INFO - LLM Enabled: False
+2025-09-16 21:41:16,612 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 21:41:16,612 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 21:41:18,658 - __main__ - INFO - API is healthy and running
+2025-09-16 21:41:18,658 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 21:41:19,053 - __main__ - INFO - Data loader is working. Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']
+2025-09-16 21:41:19,054 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 21:41:19,054 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 21:41:19,054 - __main__ - INFO - ============================================================
+2025-09-16 21:41:19,054 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 21:41:19,054 - __main__ - INFO - ============================================================
+2025-09-16 21:41:19,054 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 21:41:19,055 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 21:41:19,056 - __main__ - INFO - API is healthy and running
+2025-09-16 21:41:19,057 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 21:41:19,123 - __main__ - INFO - Data loader is working. Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']
+2025-09-16 21:41:19,123 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 21:41:19,123 - __main__ - INFO - 
+Checking system status...
+2025-09-16 21:41:19,125 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 21:41:19,125 - __main__ - INFO - 
+========================================
+2025-09-16 21:41:19,125 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 21:41:19,126 - __main__ - INFO - ========================================
+2025-09-16 21:41:19,126 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 21:41:19,191 - __main__ - INFO - Data loader is working. Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']
+2025-09-16 21:41:19,256 - __main__ - INFO - Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']
+2025-09-16 21:41:19,256 - __main__ - INFO - Using first available date from dataset: 09-01-2025
+2025-09-16 21:41:19,257 - __main__ - INFO - Sending request with date: 09-01-2025
+2025-09-16 21:41:23,409 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-16 21:41:23,409 - __main__ - ERROR - Response: {"detail":"Failed to fetch train data for date: 09-01-2025. Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']"}
+2025-09-16 21:41:23,410 - __main__ - INFO - 
+============================================================
+2025-09-16 21:41:23,410 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 21:41:23,410 - __main__ - INFO - ============================================================
+2025-09-16 21:41:23,411 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-16 21:41:23,411 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 21:41:23,411 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 21:52:25,284 - __main__ - INFO - LLM Enabled: False
+2025-09-16 21:52:25,285 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 21:52:25,285 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 21:52:27,370 - __main__ - INFO - API is healthy and running
+2025-09-16 21:52:27,370 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 21:52:27,773 - __main__ - INFO - Data loader is working. Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']
+2025-09-16 21:52:27,773 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 21:52:27,773 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 21:52:27,773 - __main__ - INFO - ============================================================
+2025-09-16 21:52:27,773 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 21:52:27,773 - __main__ - INFO - ============================================================
+2025-09-16 21:52:27,774 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 21:52:27,774 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 21:52:27,776 - __main__ - INFO - API is healthy and running
+2025-09-16 21:52:27,776 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 21:52:27,841 - __main__ - INFO - Data loader is working. Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']
+2025-09-16 21:52:27,841 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 21:52:27,841 - __main__ - INFO - 
+Checking system status...
+2025-09-16 21:52:27,843 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 21:52:27,844 - __main__ - INFO - 
+========================================
+2025-09-16 21:52:27,844 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 21:52:27,844 - __main__ - INFO - ========================================
+2025-09-16 21:52:27,844 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 21:52:27,909 - __main__ - INFO - Data loader is working. Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']
+2025-09-16 21:52:27,972 - __main__ - INFO - Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']
+2025-09-16 21:52:27,972 - __main__ - INFO - Using first available date from dataset: 09-01-2025
+2025-09-16 21:52:27,972 - __main__ - INFO - Sending request with date: 09-01-2025
+2025-09-16 21:52:32,118 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-16 21:52:32,119 - __main__ - ERROR - Response: {"detail":"Failed to fetch train data for date: 09-01-2025. Available dates: ['09-01-2025', '09-02-2025', '09-03-2025', '09-04-2025', '09-05-2025', '09-06-2025', '09-07-2025']"}
+2025-09-16 21:52:32,119 - __main__ - INFO - 
+============================================================
+2025-09-16 21:52:32,119 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 21:52:32,119 - __main__ - INFO - ============================================================
+2025-09-16 21:52:32,120 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-16 21:52:32,120 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 21:52:32,120 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 22:06:56,067 - __main__ - INFO - LLM Enabled: False
+2025-09-16 22:06:56,068 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 22:06:56,068 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 22:06:58,140 - __main__ - INFO - API is healthy and running
+2025-09-16 22:06:58,140 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 22:06:58,547 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 22:06:58,547 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 22:06:58,547 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 22:06:58,548 - __main__ - INFO - ============================================================
+2025-09-16 22:06:58,548 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 22:06:58,548 - __main__ - INFO - ============================================================
+2025-09-16 22:06:58,548 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 22:06:58,548 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 22:06:58,550 - __main__ - INFO - API is healthy and running
+2025-09-16 22:06:58,551 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 22:06:58,615 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 22:06:58,616 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 22:06:58,616 - __main__ - INFO - 
+Checking system status...
+2025-09-16 22:06:58,618 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 22:06:58,618 - __main__ - INFO - 
+========================================
+2025-09-16 22:06:58,618 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 22:06:58,618 - __main__ - INFO - ========================================
+2025-09-16 22:06:58,618 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 22:06:58,686 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 22:06:59,158 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 22:06:59,158 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-16 22:06:59,159 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-16 22:07:03,417 - __main__ - INFO - Schedule generated in 4.26 seconds
+2025-09-16 22:07:03,417 - __main__ - INFO - Results: 2 available, 8 needed
+2025-09-16 22:07:03,417 - __main__ - INFO - Optimization score: 0.5
+2025-09-16 22:07:03,417 - __main__ - INFO - Final Schedule:
+2025-09-16 22:07:03,417 - __main__ - INFO - Train TR101 -> Bay None, Position unknown, Score: 0.0
+2025-09-16 22:07:03,418 - __main__ - INFO - Train TR119 -> Bay None, Position unknown, Score: 0.0
+2025-09-16 22:07:03,418 - __main__ - INFO - Average train score: 0.00
+2025-09-16 22:07:03,418 - __main__ - WARNING - BASIC SCENARIO: PARTIAL - Good optimization but low individual scores
+2025-09-16 22:07:03,418 - __main__ - INFO - 
+========================================
+2025-09-16 22:07:03,418 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-16 22:07:03,418 - __main__ - INFO - ========================================
+2025-09-16 22:07:03,419 - __main__ - INFO - Running edge case scenarios...
+2025-09-16 22:07:03,419 - __main__ - INFO - Edge case scenarios not implemented yet
+2025-09-16 22:07:03,419 - __main__ - INFO - 
+========================================
+2025-09-16 22:07:03,419 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-16 22:07:03,419 - __main__ - INFO - ========================================
+2025-09-16 22:07:03,419 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-16 22:07:03,420 - __main__ - INFO - Stress test not implemented yet
+2025-09-16 22:07:03,420 - __main__ - INFO - 
+============================================================
+2025-09-16 22:07:03,420 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 22:07:03,420 - __main__ - INFO - ============================================================
+2025-09-16 22:07:03,420 - __main__ - INFO - Basic scenario: PARTIAL
+2025-09-16 22:07:03,420 - __main__ - INFO -    Optimization: PASSED
+2025-09-16 22:07:03,420 - __main__ - INFO -    Train scores: FAILED
+2025-09-16 22:07:03,421 - __main__ - INFO -    Time: 4.26s
+2025-09-16 22:07:03,421 - __main__ - INFO - Edge cases: 0 passed, 0 failed
+2025-09-16 22:07:03,421 - __main__ - INFO - Stress test: 0 successful, 0 failed
+2025-09-16 22:07:03,421 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 22:07:03,421 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 22:14:18,077 - __main__ - INFO - LLM Enabled: False
+2025-09-16 22:14:18,077 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 22:14:18,077 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 22:14:20,154 - __main__ - INFO - API is healthy and running
+2025-09-16 22:14:20,155 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 22:14:20,554 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 22:14:20,555 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 22:14:20,555 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 22:14:20,555 - __main__ - INFO - ============================================================
+2025-09-16 22:14:20,555 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 22:14:20,556 - __main__ - INFO - ============================================================
+2025-09-16 22:14:20,556 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 22:14:20,556 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 22:14:20,558 - __main__ - INFO - API is healthy and running
+2025-09-16 22:14:20,558 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 22:14:20,624 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 22:14:20,624 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 22:14:20,625 - __main__ - INFO - 
+Checking system status...
+2025-09-16 22:14:20,627 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 22:14:20,627 - __main__ - INFO - 
+========================================
+2025-09-16 22:14:20,627 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 22:14:20,627 - __main__ - INFO - ========================================
+2025-09-16 22:14:20,627 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 22:14:20,693 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 22:14:20,760 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 22:14:20,761 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-16 22:14:20,761 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-16 22:14:25,036 - __main__ - INFO - Schedule generated in 4.28 seconds
+2025-09-16 22:14:25,037 - __main__ - INFO - Results: 2 available, 8 needed
+2025-09-16 22:14:25,037 - __main__ - INFO - Optimization score: -0.01
+2025-09-16 22:14:25,037 - __main__ - INFO - Final Schedule:
+2025-09-16 22:14:25,037 - __main__ - INFO - Train TR101 -> Bay 1, Position middle, Score: 0.0
+2025-09-16 22:14:25,037 - __main__ - INFO - Train TR119 -> Bay 2, Position middle, Score: 0.0
+2025-09-16 22:14:25,037 - __main__ - INFO - Average train score: 0.00
+2025-09-16 22:14:25,038 - __main__ - WARNING - BASIC SCENARIO: WEAK - Low optimization score
+2025-09-16 22:14:25,038 - __main__ - INFO - 
+========================================
+2025-09-16 22:14:25,038 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-16 22:14:25,038 - __main__ - INFO - ========================================
+2025-09-16 22:14:25,038 - __main__ - INFO - Running edge case scenarios...
+2025-09-16 22:14:25,038 - __main__ - INFO - Edge case scenarios not implemented yet
+2025-09-16 22:14:25,038 - __main__ - INFO - 
+========================================
+2025-09-16 22:14:25,039 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-16 22:14:25,039 - __main__ - INFO - ========================================
+2025-09-16 22:14:25,039 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-16 22:14:25,039 - __main__ - INFO - Stress test not implemented yet
+2025-09-16 22:14:25,039 - __main__ - INFO - 
+============================================================
+2025-09-16 22:14:25,039 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 22:14:25,039 - __main__ - INFO - ============================================================
+2025-09-16 22:14:25,039 - __main__ - INFO - Basic scenario: PARTIAL
+2025-09-16 22:14:25,040 - __main__ - INFO -    Optimization: FAILED
+2025-09-16 22:14:25,040 - __main__ - INFO -    Train scores: FAILED
+2025-09-16 22:14:25,040 - __main__ - INFO -    Time: 4.28s
+2025-09-16 22:14:25,040 - __main__ - INFO - Edge cases: 0 passed, 0 failed
+2025-09-16 22:14:25,040 - __main__ - INFO - Stress test: 0 successful, 0 failed
+2025-09-16 22:14:25,040 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 22:14:25,040 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-16 23:15:23,775 - __main__ - INFO - LLM Enabled: False
+2025-09-16 23:15:23,775 - __main__ - INFO - Running initial diagnostics...
+2025-09-16 23:15:23,775 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 23:15:25,845 - __main__ - INFO - API is healthy and running
+2025-09-16 23:15:25,846 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 23:15:26,412 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 23:15:26,413 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 23:15:26,413 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-16 23:15:26,413 - __main__ - INFO - ============================================================
+2025-09-16 23:15:26,414 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-16 23:15:26,414 - __main__ - INFO - ============================================================
+2025-09-16 23:15:26,414 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-16 23:15:26,414 - __main__ - INFO - Running data loader diagnostics...
+2025-09-16 23:15:26,416 - __main__ - INFO - API is healthy and running
+2025-09-16 23:15:26,416 - __main__ - INFO - API connectivity: GOOD
+2025-09-16 23:15:26,482 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 23:15:26,482 - __main__ - INFO - Data loader: HEALTHY
+2025-09-16 23:15:26,482 - __main__ - INFO - 
+Checking system status...
+2025-09-16 23:15:26,484 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-16 23:15:26,484 - __main__ - INFO - 
+========================================
+2025-09-16 23:15:26,484 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-16 23:15:26,484 - __main__ - INFO - ========================================
+2025-09-16 23:15:26,484 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-16 23:15:26,552 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 23:15:26,620 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-16 23:15:26,620 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-16 23:15:26,621 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-16 23:15:30,790 - __main__ - ERROR - Failed to generate schedule: HTTP 500
+2025-09-16 23:15:30,790 - __main__ - ERROR - Response: {"detail":"Schedule generation failed: 'cleaning_required'"}
+2025-09-16 23:15:30,790 - __main__ - INFO - 
+============================================================
+2025-09-16 23:15:30,790 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-16 23:15:30,791 - __main__ - INFO - ============================================================
+2025-09-16 23:15:30,791 - __main__ - ERROR - Basic scenario: FAILED - HTTP 500
+2025-09-16 23:15:30,791 - __main__ - INFO - 
+Test suite completed!
+2025-09-16 23:15:30,791 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 17:40:09,168 - __main__ - INFO - LLM Enabled: False
+2025-09-17 17:40:09,168 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 17:40:09,168 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 17:40:11,218 - __main__ - INFO - API is healthy and running
+2025-09-17 17:40:11,220 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 17:40:13,247 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 17:40:13,247 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 17:40:13,247 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 17:40:13,247 - __main__ - INFO - ============================================================
+2025-09-17 17:40:13,247 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 17:40:13,247 - __main__ - INFO - ============================================================
+2025-09-17 17:40:13,247 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 17:40:13,247 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 17:40:13,259 - __main__ - INFO - API is healthy and running
+2025-09-17 17:40:13,260 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 17:40:13,316 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 17:40:13,316 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 17:40:13,316 - __main__ - INFO - 
+Checking system status...
+2025-09-17 17:40:13,327 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-17 17:40:13,328 - __main__ - INFO - 
+========================================
+2025-09-17 17:40:13,328 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 17:40:13,328 - __main__ - INFO - ========================================
+2025-09-17 17:40:13,328 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 17:40:13,384 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 17:40:13,462 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 17:40:13,463 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 17:40:13,463 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 17:40:17,662 - __main__ - INFO - Schedule generated in 4.20 seconds
+2025-09-17 17:40:17,662 - __main__ - INFO - Results: 2 available, 8 needed
+2025-09-17 17:40:17,662 - __main__ - INFO - Optimization score: -0.01
+2025-09-17 17:40:17,662 - __main__ - INFO - Final Schedule:
+2025-09-17 17:40:17,662 - __main__ - INFO - Train TR116 -> Bay 1, Position middle, Score: 0.0
+2025-09-17 17:40:17,663 - __main__ - INFO - Train TR119 -> Bay 2, Position middle, Score: 0.0
+2025-09-17 17:40:17,663 - __main__ - INFO - Average train score: 0.00
+2025-09-17 17:40:17,663 - __main__ - WARNING - BASIC SCENARIO: WEAK - Low optimization score
+2025-09-17 17:40:17,663 - __main__ - INFO - 
+========================================
+2025-09-17 17:40:17,663 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 17:40:17,664 - __main__ - INFO - ========================================
+2025-09-17 17:40:17,664 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 17:40:17,664 - __main__ - INFO - Edge case scenarios not implemented yet
+2025-09-17 17:40:17,664 - __main__ - INFO - 
+========================================
+2025-09-17 17:40:17,664 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 17:40:17,664 - __main__ - INFO - ========================================
+2025-09-17 17:40:17,665 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 17:40:17,665 - __main__ - INFO - Stress test not implemented yet
+2025-09-17 17:40:17,665 - __main__ - INFO - 
+============================================================
+2025-09-17 17:40:17,665 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 17:40:17,666 - __main__ - INFO - ============================================================
+2025-09-17 17:40:17,666 - __main__ - INFO - Basic scenario: PARTIAL
+2025-09-17 17:40:17,666 - __main__ - INFO -    Optimization: FAILED
+2025-09-17 17:40:17,666 - __main__ - INFO -    Train scores: FAILED
+2025-09-17 17:40:17,666 - __main__ - INFO -    Time: 4.20s
+2025-09-17 17:40:17,666 - __main__ - INFO - Edge cases: 0 passed, 0 failed
+2025-09-17 17:40:17,667 - __main__ - INFO - Stress test: 0 successful, 0 failed
+2025-09-17 17:40:17,667 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 17:40:17,667 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 17:56:19,641 - __main__ - INFO - LLM Enabled: False
+2025-09-17 17:56:19,641 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 17:56:19,641 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 17:56:21,725 - __main__ - INFO - API is healthy and running
+2025-09-17 17:56:21,725 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 17:56:22,143 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 17:56:22,143 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 17:56:22,143 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 17:56:22,143 - __main__ - INFO - ============================================================
+2025-09-17 17:56:22,143 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 17:56:22,143 - __main__ - INFO - ============================================================
+2025-09-17 17:56:22,143 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 17:56:22,143 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 17:56:22,157 - __main__ - INFO - API is healthy and running
+2025-09-17 17:56:22,157 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 17:56:22,222 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 17:56:22,222 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 17:56:22,222 - __main__ - INFO - 
+Checking system status...
+2025-09-17 17:56:22,225 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-17 17:56:22,225 - __main__ - INFO - 
+========================================
+2025-09-17 17:56:22,225 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 17:56:22,225 - __main__ - INFO - ========================================
+2025-09-17 17:56:22,225 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 17:56:22,281 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 17:56:22,356 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 17:56:22,357 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 17:56:22,357 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 17:56:26,541 - __main__ - INFO - Schedule generated in 4.18 seconds
+2025-09-17 17:56:26,541 - __main__ - INFO - Results: 2 available, 8 needed
+2025-09-17 17:56:26,541 - __main__ - INFO - Optimization score: -0.01
+2025-09-17 17:56:26,541 - __main__ - INFO - Final Schedule:
+2025-09-17 17:56:26,541 - __main__ - INFO - Train TR116 -> Bay 1, Position middle, Score: 0.0
+2025-09-17 17:56:26,541 - __main__ - INFO - Train TR119 -> Bay 2, Position middle, Score: 0.0
+2025-09-17 17:56:26,541 - __main__ - INFO - Average train score: 0.00
+2025-09-17 17:56:26,542 - __main__ - WARNING - BASIC SCENARIO: WEAK - Low optimization score
+2025-09-17 17:56:26,542 - __main__ - INFO - 
+========================================
+2025-09-17 17:56:26,542 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 17:56:26,542 - __main__ - INFO - ========================================
+2025-09-17 17:56:26,542 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 17:56:26,542 - __main__ - INFO - Edge case scenarios not implemented yet
+2025-09-17 17:56:26,543 - __main__ - INFO - 
+========================================
+2025-09-17 17:56:26,543 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 17:56:26,543 - __main__ - INFO - ========================================
+2025-09-17 17:56:26,543 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 17:56:26,543 - __main__ - INFO - Stress test not implemented yet
+2025-09-17 17:56:26,543 - __main__ - INFO - 
+============================================================
+2025-09-17 17:56:26,543 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 17:56:26,544 - __main__ - INFO - ============================================================
+2025-09-17 17:56:26,544 - __main__ - INFO - Basic scenario: PARTIAL
+2025-09-17 17:56:26,544 - __main__ - INFO -    Optimization: FAILED
+2025-09-17 17:56:26,544 - __main__ - INFO -    Train scores: FAILED
+2025-09-17 17:56:26,544 - __main__ - INFO -    Time: 4.18s
+2025-09-17 17:56:26,544 - __main__ - INFO - Edge cases: 0 passed, 0 failed
+2025-09-17 17:56:26,544 - __main__ - INFO - Stress test: 0 successful, 0 failed
+2025-09-17 17:56:26,544 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 17:56:26,544 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 19:12:19,449 - __main__ - INFO - LLM Enabled: False
+2025-09-17 19:12:19,449 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 19:12:19,449 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 19:12:21,518 - __main__ - INFO - API is healthy and running
+2025-09-17 19:12:21,518 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 19:12:22,051 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 19:12:22,052 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 19:12:22,052 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 19:12:22,052 - __main__ - INFO - ============================================================
+2025-09-17 19:12:22,052 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 19:12:22,053 - __main__ - INFO - ============================================================
+2025-09-17 19:12:22,053 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 19:12:22,053 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 19:12:22,055 - __main__ - INFO - API is healthy and running
+2025-09-17 19:12:22,055 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 19:12:22,123 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 19:12:22,124 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 19:12:22,124 - __main__ - INFO - 
+Checking system status...
+2025-09-17 19:12:22,126 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-17 19:12:22,126 - __main__ - INFO - 
+========================================
+2025-09-17 19:12:22,126 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 19:12:22,126 - __main__ - INFO - ========================================
+2025-09-17 19:12:22,126 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 19:12:22,184 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 19:12:22,257 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 19:12:22,257 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 19:12:22,257 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 19:12:26,434 - __main__ - INFO - Schedule generated in 4.18 seconds
+2025-09-17 19:12:26,434 - __main__ - INFO - Results: 2 available, 8 needed
+2025-09-17 19:12:26,434 - __main__ - INFO - Optimization score: -0.01
+2025-09-17 19:12:26,434 - __main__ - INFO - Final Schedule:
+2025-09-17 19:12:26,434 - __main__ - INFO - Train TR116 -> Bay 1, Position middle, Score: 0.0
+2025-09-17 19:12:26,435 - __main__ - INFO - Train TR119 -> Bay 2, Position middle, Score: 0.0
+2025-09-17 19:12:26,435 - __main__ - INFO - Average train score: 0.00
+2025-09-17 19:12:26,435 - __main__ - WARNING - BASIC SCENARIO: WEAK - Low optimization score
+2025-09-17 19:12:26,435 - __main__ - INFO - 
+========================================
+2025-09-17 19:12:26,435 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 19:12:26,435 - __main__ - INFO - ========================================
+2025-09-17 19:12:26,435 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 19:12:26,436 - __main__ - INFO - Edge case scenarios not implemented yet
+2025-09-17 19:12:26,436 - __main__ - INFO - 
+========================================
+2025-09-17 19:12:26,436 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 19:12:26,436 - __main__ - INFO - ========================================
+2025-09-17 19:12:26,436 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 19:12:26,436 - __main__ - INFO - Stress test not implemented yet
+2025-09-17 19:12:26,436 - __main__ - INFO - 
+============================================================
+2025-09-17 19:12:26,437 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 19:12:26,437 - __main__ - INFO - ============================================================
+2025-09-17 19:12:26,437 - __main__ - INFO - Basic scenario: PARTIAL
+2025-09-17 19:12:26,437 - __main__ - INFO -    Optimization: FAILED
+2025-09-17 19:12:26,437 - __main__ - INFO -    Train scores: FAILED
+2025-09-17 19:12:26,438 - __main__ - INFO -    Time: 4.18s
+2025-09-17 19:12:26,438 - __main__ - INFO - Edge cases: 0 passed, 0 failed
+2025-09-17 19:12:26,438 - __main__ - INFO - Stress test: 0 successful, 0 failed
+2025-09-17 19:12:26,438 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 19:12:26,438 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 20:06:46,416 - __main__ - INFO - LLM Enabled: False
+2025-09-17 20:06:46,416 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 20:06:46,416 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 20:06:48,481 - __main__ - INFO - API is healthy and running
+2025-09-17 20:06:48,481 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 20:06:48,868 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 20:06:48,868 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 20:06:48,868 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 20:06:48,868 - __main__ - INFO - ============================================================
+2025-09-17 20:06:48,868 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 20:06:48,868 - __main__ - INFO - ============================================================
+2025-09-17 20:06:48,868 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 20:06:48,868 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 20:06:48,876 - __main__ - INFO - API is healthy and running
+2025-09-17 20:06:48,876 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 20:06:48,942 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 20:06:48,942 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 20:06:48,942 - __main__ - INFO - 
+Checking system status...
+2025-09-17 20:06:48,944 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-17 20:06:48,944 - __main__ - INFO - 
+========================================
+2025-09-17 20:06:48,944 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 20:06:48,944 - __main__ - INFO - ========================================
+2025-09-17 20:06:48,944 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 20:06:49,000 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 20:06:49,077 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 20:06:49,077 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 20:06:49,078 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 20:06:53,213 - __main__ - INFO - Schedule generated in 4.13 seconds
+2025-09-17 20:06:53,213 - __main__ - INFO - Results: 2 available, 8 needed
+2025-09-17 20:06:53,213 - __main__ - INFO - Optimization score: 0.3
+2025-09-17 20:06:53,213 - __main__ - INFO - Final Schedule:
+2025-09-17 20:06:53,214 - __main__ - INFO - Train TR101 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:06:53,214 - __main__ - INFO - Train TR103 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:06:53,214 - __main__ - INFO - Train TR107 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:06:53,214 - __main__ - INFO - Train TR110 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:06:53,214 - __main__ - INFO - Train TR114 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:06:53,214 - __main__ - INFO - Train TR123 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:06:53,214 - __main__ - INFO - Train TR105 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:06:53,215 - __main__ - INFO - Train TR106 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:06:53,215 - __main__ - INFO - Average train score: 0.50
+2025-09-17 20:06:53,215 - __main__ - WARNING - BASIC SCENARIO: WEAK - Low optimization score
+2025-09-17 20:06:53,215 - __main__ - INFO - 
+========================================
+2025-09-17 20:06:53,215 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 20:06:53,216 - __main__ - INFO - ========================================
+2025-09-17 20:06:53,216 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 20:06:53,216 - __main__ - INFO - Edge case scenarios not implemented yet
+2025-09-17 20:06:53,216 - __main__ - INFO - 
+========================================
+2025-09-17 20:06:53,216 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 20:06:53,216 - __main__ - INFO - ========================================
+2025-09-17 20:06:53,217 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 20:06:53,217 - __main__ - INFO - Stress test not implemented yet
+2025-09-17 20:06:53,217 - __main__ - INFO - 
+============================================================
+2025-09-17 20:06:53,217 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 20:06:53,218 - __main__ - INFO - ============================================================
+2025-09-17 20:06:53,218 - __main__ - INFO - Basic scenario: PARTIAL
+2025-09-17 20:06:53,218 - __main__ - INFO -    Optimization: FAILED
+2025-09-17 20:06:53,218 - __main__ - INFO -    Train scores: PASSED
+2025-09-17 20:06:53,218 - __main__ - INFO -    Time: 4.13s
+2025-09-17 20:06:53,218 - __main__ - INFO - Edge cases: 0 passed, 0 failed
+2025-09-17 20:06:53,218 - __main__ - INFO - Stress test: 0 successful, 0 failed
+2025-09-17 20:06:53,218 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 20:06:53,218 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 20:49:06,355 - __main__ - INFO - LLM Enabled: False
+2025-09-17 20:49:06,355 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 20:49:06,356 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 20:49:08,420 - __main__ - INFO - API is healthy and running
+2025-09-17 20:49:08,420 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 20:49:08,763 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 20:49:08,763 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 20:49:08,763 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 20:49:08,763 - __main__ - INFO - ============================================================
+2025-09-17 20:49:08,763 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 20:49:08,763 - __main__ - INFO - ============================================================
+2025-09-17 20:49:08,763 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 20:49:08,769 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 20:49:08,770 - __main__ - INFO - API is healthy and running
+2025-09-17 20:49:08,771 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 20:49:08,836 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 20:49:08,836 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 20:49:08,837 - __main__ - INFO - 
+Checking system status...
+2025-09-17 20:49:08,839 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-17 20:49:08,839 - __main__ - INFO - 
+========================================
+2025-09-17 20:49:08,839 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 20:49:08,839 - __main__ - INFO - ========================================
+2025-09-17 20:49:08,839 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 20:49:08,905 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 20:49:08,969 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 20:49:08,970 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 20:49:08,970 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 20:49:13,132 - __main__ - INFO - Schedule generated in 4.16 seconds
+2025-09-17 20:49:13,132 - __main__ - INFO - Results: 8 available, 8 needed
+2025-09-17 20:49:13,132 - __main__ - INFO - Optimization score: -0.01
+2025-09-17 20:49:13,132 - __main__ - INFO - Final Schedule:
+2025-09-17 20:49:13,132 - __main__ - INFO - Train TR116 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:13,133 - __main__ - INFO - Train TR119 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:13,133 - __main__ - INFO - Train TR101 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:13,133 - __main__ - INFO - Train TR103 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:13,133 - __main__ - INFO - Train TR107 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:13,133 - __main__ - INFO - Train TR110 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:13,133 - __main__ - INFO - Train TR114 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:13,133 - __main__ - INFO - Train TR123 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:13,133 - __main__ - INFO - Average train score: 0.50
+2025-09-17 20:49:13,133 - __main__ - INFO - BASIC SCENARIO: PASSED - Good optimization and scores
+2025-09-17 20:49:13,133 - __main__ - INFO - 
+========================================
+2025-09-17 20:49:13,133 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 20:49:13,134 - __main__ - INFO - ========================================
+2025-09-17 20:49:13,134 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 20:49:13,134 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-17 20:49:13,134 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-17 20:49:13,134 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-17 20:49:13,134 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-17 20:49:13,134 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-17 20:49:13,134 - __main__ - INFO - 
+========================================
+2025-09-17 20:49:13,134 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 20:49:13,134 - __main__ - INFO - ========================================
+2025-09-17 20:49:13,135 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 20:49:13,135 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-17 20:49:13,135 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-17 20:49:13,135 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 20:49:13,135 - __main__ - INFO - 
+============================================================
+2025-09-17 20:49:13,135 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 20:49:13,135 - __main__ - INFO - ============================================================
+2025-09-17 20:49:13,135 - __main__ - INFO - Basic scenario: PASSED
+2025-09-17 20:49:13,135 - __main__ - INFO -    Optimization: PASSED (8/8 trains scheduled)
+2025-09-17 20:49:13,135 - __main__ - INFO -    Train scores: PASSED
+2025-09-17 20:49:13,136 - __main__ - INFO -    Time: 4.16s
+2025-09-17 20:49:13,136 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-17 20:49:13,136 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 20:49:13,136 - __main__ - INFO - 
+OVERALL TEST SUITE: PASSED ✅
+2025-09-17 20:49:13,136 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 20:49:13,136 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 20:49:48,702 - __main__ - INFO - LLM Enabled: False
+2025-09-17 20:49:48,703 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 20:49:48,703 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 20:49:50,744 - __main__ - INFO - API is healthy and running
+2025-09-17 20:49:50,745 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 20:49:51,091 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 20:49:51,091 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 20:49:51,092 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 20:49:51,092 - __main__ - INFO - ============================================================
+2025-09-17 20:49:51,092 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 20:49:51,092 - __main__ - INFO - ============================================================
+2025-09-17 20:49:51,092 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 20:49:51,092 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 20:49:51,094 - __main__ - INFO - API is healthy and running
+2025-09-17 20:49:51,094 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 20:49:51,162 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 20:49:51,162 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 20:49:51,162 - __main__ - INFO - 
+Checking system status...
+2025-09-17 20:49:51,164 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-17 20:49:51,164 - __main__ - INFO - 
+========================================
+2025-09-17 20:49:51,164 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 20:49:51,164 - __main__ - INFO - ========================================
+2025-09-17 20:49:51,164 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 20:49:51,234 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 20:49:51,304 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 20:49:51,304 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 20:49:51,305 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 20:49:55,478 - __main__ - INFO - Schedule generated in 4.17 seconds
+2025-09-17 20:49:55,479 - __main__ - INFO - Results: 8 available, 8 needed
+2025-09-17 20:49:55,479 - __main__ - INFO - Optimization score: -0.01
+2025-09-17 20:49:55,479 - __main__ - INFO - Final Schedule:
+2025-09-17 20:49:55,479 - __main__ - INFO - Train TR116 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:55,479 - __main__ - INFO - Train TR119 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:55,479 - __main__ - INFO - Train TR101 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:55,479 - __main__ - INFO - Train TR103 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:55,479 - __main__ - INFO - Train TR107 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:55,480 - __main__ - INFO - Train TR110 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:55,480 - __main__ - INFO - Train TR114 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:55,480 - __main__ - INFO - Train TR123 -> Bay 1, Position head, Score: 0.5
+2025-09-17 20:49:55,480 - __main__ - INFO - Average train score: 0.50
+2025-09-17 20:49:55,480 - __main__ - WARNING - BASIC SCENARIO: WEAK - Low optimization score
+2025-09-17 20:49:55,480 - __main__ - INFO - 
+========================================
+2025-09-17 20:49:55,481 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 20:49:55,481 - __main__ - INFO - ========================================
+2025-09-17 20:49:55,482 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 20:49:55,482 - __main__ - INFO - Edge case scenarios not implemented yet
+2025-09-17 20:49:55,482 - __main__ - INFO - 
+========================================
+2025-09-17 20:49:55,482 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 20:49:55,482 - __main__ - INFO - ========================================
+2025-09-17 20:49:55,482 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 20:49:55,482 - __main__ - INFO - Stress test not implemented yet
+2025-09-17 20:49:55,482 - __main__ - INFO - 
+============================================================
+2025-09-17 20:49:55,482 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 20:49:55,483 - __main__ - INFO - ============================================================
+2025-09-17 20:49:55,483 - __main__ - INFO - Basic scenario: PARTIAL
+2025-09-17 20:49:55,483 - __main__ - INFO -    Optimization: FAILED
+2025-09-17 20:49:55,483 - __main__ - INFO -    Train scores: PASSED
+2025-09-17 20:49:55,483 - __main__ - INFO -    Time: 4.17s
+2025-09-17 20:49:55,483 - __main__ - INFO - Edge cases: 0 passed, 0 failed
+2025-09-17 20:49:55,483 - __main__ - INFO - Stress test: 0 successful, 0 failed
+2025-09-17 20:49:55,484 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 20:49:55,484 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 21:09:07,961 - __main__ - INFO - LLM Enabled: False
+2025-09-17 21:09:07,961 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 21:09:07,961 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:09:10,009 - __main__ - INFO - API is healthy and running
+2025-09-17 21:09:10,009 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:09:10,369 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:09:10,370 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:09:10,370 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 21:09:10,370 - __main__ - INFO - ============================================================
+2025-09-17 21:09:10,370 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 21:09:10,370 - __main__ - INFO - ============================================================
+2025-09-17 21:09:10,370 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 21:09:10,371 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:09:10,373 - __main__ - INFO - API is healthy and running
+2025-09-17 21:09:10,374 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:09:10,438 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:09:10,441 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:09:10,441 - __main__ - INFO - 
+Checking system status...
+2025-09-17 21:09:10,443 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-17 21:09:10,443 - __main__ - INFO - 
+========================================
+2025-09-17 21:09:10,443 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 21:09:10,443 - __main__ - INFO - ========================================
+2025-09-17 21:09:10,444 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 21:09:10,505 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:09:10,577 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:09:10,577 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 21:09:10,577 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 21:09:14,740 - __main__ - INFO - Schedule generated in 4.16 seconds
+2025-09-17 21:09:14,741 - __main__ - INFO - Results: 8 available, 8 needed
+2025-09-17 21:09:14,741 - __main__ - INFO - Optimization score: -0.01
+2025-09-17 21:09:14,741 - __main__ - INFO - Final Schedule:
+2025-09-17 21:09:14,741 - __main__ - INFO - Train TR116 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:09:14,742 - __main__ - INFO - Train TR119 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:09:14,742 - __main__ - INFO - Train TR101 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:09:14,742 - __main__ - INFO - Train TR103 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:09:14,742 - __main__ - INFO - Train TR107 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:09:14,742 - __main__ - INFO - Train TR110 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:09:14,742 - __main__ - INFO - Train TR114 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:09:14,743 - __main__ - INFO - Train TR123 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:09:14,743 - __main__ - INFO - Average train score: 0.50
+2025-09-17 21:09:14,743 - __main__ - INFO - BASIC SCENARIO: PASSED - Good optimization and scores
+2025-09-17 21:09:14,743 - __main__ - INFO - 
+========================================
+2025-09-17 21:09:14,743 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 21:09:14,743 - __main__ - INFO - ========================================
+2025-09-17 21:09:14,743 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 21:09:14,743 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-17 21:09:14,743 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-17 21:09:14,744 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-17 21:09:14,744 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-17 21:09:14,744 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-17 21:09:14,744 - __main__ - INFO - 
+========================================
+2025-09-17 21:09:14,744 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 21:09:14,744 - __main__ - INFO - ========================================
+2025-09-17 21:09:14,745 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 21:09:14,745 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-17 21:09:14,745 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-17 21:09:14,745 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:09:14,745 - __main__ - INFO - 
+============================================================
+2025-09-17 21:09:14,745 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 21:09:14,745 - __main__ - INFO - ============================================================
+2025-09-17 21:09:14,746 - __main__ - INFO - Basic scenario: PASSED
+2025-09-17 21:09:14,746 - __main__ - INFO -    Optimization: PASSED (8/8 trains scheduled)
+2025-09-17 21:09:14,746 - __main__ - INFO -    Train scores: PASSED
+2025-09-17 21:09:14,746 - __main__ - INFO -    Time: 4.16s
+2025-09-17 21:09:14,746 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-17 21:09:14,747 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:09:14,747 - __main__ - INFO - 
+OVERALL TEST SUITE: PASSED
+2025-09-17 21:09:14,747 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 21:09:14,747 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 21:21:21,719 - __main__ - INFO - LLM Enabled: False
+2025-09-17 21:21:21,719 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 21:21:21,719 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:21:23,785 - __main__ - INFO - API is healthy and running
+2025-09-17 21:21:23,785 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:21:24,127 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:21:24,127 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:21:24,127 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 21:21:24,127 - __main__ - INFO - ============================================================
+2025-09-17 21:21:24,127 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 21:21:24,127 - __main__ - INFO - ============================================================
+2025-09-17 21:21:24,127 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 21:21:24,127 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:21:24,137 - __main__ - INFO - API is healthy and running
+2025-09-17 21:21:24,137 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:21:24,204 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:21:24,205 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:21:24,205 - __main__ - INFO - 
+Checking system status...
+2025-09-17 21:21:24,207 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-17 21:21:24,207 - __main__ - INFO - 
+========================================
+2025-09-17 21:21:24,207 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 21:21:24,207 - __main__ - INFO - ========================================
+2025-09-17 21:21:24,207 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 21:21:24,264 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:21:24,336 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:21:24,337 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 21:21:24,337 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 21:21:28,500 - __main__ - INFO - Schedule generated in 4.16 seconds
+2025-09-17 21:21:28,500 - __main__ - INFO - Results: 8 available, 8 needed
+2025-09-17 21:21:28,500 - __main__ - INFO - Optimization score: -0.01
+2025-09-17 21:21:28,500 - __main__ - INFO - Final Schedule:
+2025-09-17 21:21:28,500 - __main__ - INFO - Train TR116 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:21:28,501 - __main__ - INFO - Train TR119 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:21:28,501 - __main__ - INFO - Train TR101 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:21:28,501 - __main__ - INFO - Train TR103 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:21:28,501 - __main__ - INFO - Train TR107 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:21:28,501 - __main__ - INFO - Train TR110 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:21:28,501 - __main__ - INFO - Train TR114 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:21:28,501 - __main__ - INFO - Train TR123 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:21:28,502 - __main__ - INFO - Average train score: 0.50
+2025-09-17 21:21:28,502 - __main__ - INFO - BASIC SCENARIO: PASSED - Good optimization and scores
+2025-09-17 21:21:28,502 - __main__ - INFO - 
+========================================
+2025-09-17 21:21:28,502 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 21:21:28,502 - __main__ - INFO - ========================================
+2025-09-17 21:21:28,502 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 21:21:28,502 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-17 21:21:28,503 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-17 21:21:28,503 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-17 21:21:28,503 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-17 21:21:28,503 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-17 21:21:28,503 - __main__ - INFO - 
+========================================
+2025-09-17 21:21:28,503 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 21:21:28,503 - __main__ - INFO - ========================================
+2025-09-17 21:21:28,504 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 21:21:28,504 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-17 21:21:28,504 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-17 21:21:28,504 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:21:28,506 - __main__ - INFO - 
+============================================================
+2025-09-17 21:21:28,506 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 21:21:28,506 - __main__ - INFO - ============================================================
+2025-09-17 21:21:28,506 - __main__ - INFO - Basic scenario: PASSED
+2025-09-17 21:21:28,506 - __main__ - INFO -    Optimization: PASSED (8/8 trains scheduled)
+2025-09-17 21:21:28,506 - __main__ - INFO -    Train scores: PASSED
+2025-09-17 21:21:28,507 - __main__ - INFO -    Time: 4.16s
+2025-09-17 21:21:28,507 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-17 21:21:28,507 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:21:28,507 - __main__ - INFO - 
+OVERALL TEST SUITE: PASSED
+2025-09-17 21:21:28,507 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 21:21:28,507 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 21:30:52,324 - __main__ - INFO - LLM Enabled: False
+2025-09-17 21:30:52,324 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 21:30:52,324 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:30:54,375 - __main__ - INFO - API is healthy and running
+2025-09-17 21:30:54,375 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:30:54,721 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:30:54,721 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:30:54,721 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 21:30:54,721 - __main__ - INFO - ============================================================
+2025-09-17 21:30:54,721 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 21:30:54,721 - __main__ - INFO - ============================================================
+2025-09-17 21:30:54,721 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 21:30:54,722 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:30:54,723 - __main__ - INFO - API is healthy and running
+2025-09-17 21:30:54,724 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:30:54,789 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:30:54,790 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:30:54,790 - __main__ - INFO - 
+Checking system status...
+2025-09-17 21:30:54,792 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-17 21:30:54,792 - __main__ - INFO - 
+========================================
+2025-09-17 21:30:54,792 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 21:30:54,792 - __main__ - INFO - ========================================
+2025-09-17 21:30:54,792 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 21:30:54,858 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:30:54,924 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:30:54,924 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 21:30:54,924 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 21:30:59,045 - __main__ - INFO - Schedule generated in 4.12 seconds
+2025-09-17 21:30:59,046 - __main__ - INFO - Results: 8 available, 8 needed
+2025-09-17 21:30:59,046 - __main__ - INFO - Optimization score: 1.0
+2025-09-17 21:30:59,046 - __main__ - INFO - Final Schedule:
+2025-09-17 21:30:59,046 - __main__ - INFO - Train TR116 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:30:59,046 - __main__ - INFO - Train TR119 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:30:59,046 - __main__ - INFO - Train TR101 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:30:59,046 - __main__ - INFO - Train TR103 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:30:59,046 - __main__ - INFO - Train TR107 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:30:59,046 - __main__ - INFO - Train TR110 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:30:59,047 - __main__ - INFO - Train TR114 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:30:59,047 - __main__ - INFO - Train TR123 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:30:59,047 - __main__ - INFO - Average train score: 0.50
+2025-09-17 21:30:59,047 - __main__ - INFO - BASIC SCENARIO: PASSED - Good optimization and scores
+2025-09-17 21:30:59,047 - __main__ - INFO - 
+========================================
+2025-09-17 21:30:59,047 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 21:30:59,047 - __main__ - INFO - ========================================
+2025-09-17 21:30:59,047 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 21:30:59,047 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-17 21:30:59,048 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-17 21:30:59,048 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-17 21:30:59,048 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-17 21:30:59,048 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-17 21:30:59,048 - __main__ - INFO - 
+========================================
+2025-09-17 21:30:59,048 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 21:30:59,048 - __main__ - INFO - ========================================
+2025-09-17 21:30:59,048 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 21:30:59,048 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-17 21:30:59,048 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-17 21:30:59,049 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:30:59,049 - __main__ - INFO - 
+============================================================
+2025-09-17 21:30:59,049 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 21:30:59,049 - __main__ - INFO - ============================================================
+2025-09-17 21:30:59,049 - __main__ - INFO - Basic scenario: PASSED
+2025-09-17 21:30:59,049 - __main__ - INFO -    Optimization: PASSED (8/8 trains scheduled)
+2025-09-17 21:30:59,050 - __main__ - INFO -    Train scores: PASSED
+2025-09-17 21:30:59,050 - __main__ - INFO -    Time: 4.12s
+2025-09-17 21:30:59,050 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-17 21:30:59,050 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:30:59,050 - __main__ - INFO - 
+OVERALL TEST SUITE: PASSED
+2025-09-17 21:30:59,050 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 21:30:59,050 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 21:36:28,494 - __main__ - INFO - LLM Enabled: False
+2025-09-17 21:36:28,494 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 21:36:28,494 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:36:30,573 - __main__ - INFO - API is healthy and running
+2025-09-17 21:36:30,573 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:36:30,915 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:36:30,915 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:36:30,915 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 21:36:30,915 - __main__ - INFO - ============================================================
+2025-09-17 21:36:30,915 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 21:36:30,915 - __main__ - INFO - ============================================================
+2025-09-17 21:36:30,915 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 21:36:30,925 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:36:30,926 - __main__ - INFO - API is healthy and running
+2025-09-17 21:36:30,927 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:36:30,994 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:36:30,995 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:36:30,995 - __main__ - INFO - 
+Checking system status...
+2025-09-17 21:36:30,996 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-17 21:36:30,996 - __main__ - INFO - 
+========================================
+2025-09-17 21:36:30,996 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 21:36:30,996 - __main__ - INFO - ========================================
+2025-09-17 21:36:30,997 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 21:36:31,055 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:36:31,127 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:36:31,127 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 21:36:31,127 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 21:36:35,276 - __main__ - INFO - Schedule generated in 4.15 seconds
+2025-09-17 21:36:35,276 - __main__ - INFO - Results: 8 available, 8 needed
+2025-09-17 21:36:35,276 - __main__ - INFO - Optimization score: 1.0
+2025-09-17 21:36:35,278 - __main__ - INFO - Final Schedule:
+2025-09-17 21:36:35,278 - __main__ - INFO - Train TR116 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:36:35,278 - __main__ - INFO - Train TR119 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:36:35,278 - __main__ - INFO - Train TR101 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:36:35,279 - __main__ - INFO - Train TR103 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:36:35,279 - __main__ - INFO - Train TR107 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:36:35,281 - __main__ - INFO - Train TR110 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:36:35,282 - __main__ - INFO - Train TR114 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:36:35,282 - __main__ - INFO - Train TR123 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:36:35,284 - __main__ - INFO - Average train score: 0.50
+2025-09-17 21:36:35,284 - __main__ - INFO - BASIC SCENARIO: PASSED - Good optimization and scores
+2025-09-17 21:36:35,285 - __main__ - INFO - 
+========================================
+2025-09-17 21:36:35,285 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 21:36:35,285 - __main__ - INFO - ========================================
+2025-09-17 21:36:35,286 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 21:36:35,287 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-17 21:36:35,287 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-17 21:36:35,287 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-17 21:36:35,288 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-17 21:36:35,288 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-17 21:36:35,288 - __main__ - INFO - 
+========================================
+2025-09-17 21:36:35,288 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 21:36:35,289 - __main__ - INFO - ========================================
+2025-09-17 21:36:35,289 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 21:36:35,289 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-17 21:36:35,289 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-17 21:36:35,289 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:36:35,290 - __main__ - INFO - 
+============================================================
+2025-09-17 21:36:35,290 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 21:36:35,290 - __main__ - INFO - ============================================================
+2025-09-17 21:36:35,291 - __main__ - INFO - Basic scenario: PASSED
+2025-09-17 21:36:35,291 - __main__ - INFO -    Optimization: PASSED (8/8 trains scheduled)
+2025-09-17 21:36:35,291 - __main__ - INFO -    Train scores: PASSED
+2025-09-17 21:36:35,291 - __main__ - INFO -    Time: 4.15s
+2025-09-17 21:36:35,292 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-17 21:36:35,292 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:36:35,292 - __main__ - INFO - 
+OVERALL TEST SUITE: PASSED
+2025-09-17 21:36:35,292 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 21:36:35,292 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 21:41:01,824 - __main__ - INFO - LLM Enabled: False
+2025-09-17 21:41:01,824 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 21:41:01,824 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:41:03,876 - __main__ - INFO - API is healthy and running
+2025-09-17 21:41:03,876 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:41:04,227 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:41:04,229 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:41:04,229 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 21:41:04,229 - __main__ - INFO - ============================================================
+2025-09-17 21:41:04,230 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 21:41:04,230 - __main__ - INFO - ============================================================
+2025-09-17 21:41:04,230 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 21:41:04,230 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:41:04,232 - __main__ - INFO - API is healthy and running
+2025-09-17 21:41:04,232 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:41:04,297 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:41:04,298 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:41:04,298 - __main__ - INFO - 
+Checking system status...
+2025-09-17 21:41:04,300 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-17 21:41:04,300 - __main__ - INFO - 
+========================================
+2025-09-17 21:41:04,300 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 21:41:04,300 - __main__ - INFO - ========================================
+2025-09-17 21:41:04,300 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 21:41:04,358 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:41:04,429 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:41:04,429 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 21:41:04,429 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 21:41:08,569 - __main__ - INFO - Schedule generated in 4.14 seconds
+2025-09-17 21:41:08,570 - __main__ - INFO - Results: 8 available, 8 needed
+2025-09-17 21:41:08,570 - __main__ - INFO - Optimization score: 1.0
+2025-09-17 21:41:08,570 - __main__ - INFO - Final Schedule:
+2025-09-17 21:41:08,570 - __main__ - INFO - Train TR116 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:41:08,570 - __main__ - INFO - Train TR119 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:41:08,570 - __main__ - INFO - Train TR101 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:41:08,570 - __main__ - INFO - Train TR103 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:41:08,570 - __main__ - INFO - Train TR107 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:41:08,572 - __main__ - INFO - Train TR110 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:41:08,572 - __main__ - INFO - Train TR114 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:41:08,572 - __main__ - INFO - Train TR123 -> Bay 1, Position head, Score: 0.5
+2025-09-17 21:41:08,572 - __main__ - INFO - Average train score: 0.50
+2025-09-17 21:41:08,572 - __main__ - INFO - BASIC SCENARIO: PASSED - Good optimization and scores
+2025-09-17 21:41:08,572 - __main__ - INFO - 
+========================================
+2025-09-17 21:41:08,573 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 21:41:08,573 - __main__ - INFO - ========================================
+2025-09-17 21:41:08,573 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 21:41:08,573 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-17 21:41:08,573 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-17 21:41:08,573 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-17 21:41:08,574 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-17 21:41:08,574 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-17 21:41:08,574 - __main__ - INFO - 
+========================================
+2025-09-17 21:41:08,574 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 21:41:08,574 - __main__ - INFO - ========================================
+2025-09-17 21:41:08,574 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 21:41:08,574 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-17 21:41:08,575 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-17 21:41:08,575 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:41:08,575 - __main__ - INFO - 
+============================================================
+2025-09-17 21:41:08,575 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 21:41:08,575 - __main__ - INFO - ============================================================
+2025-09-17 21:41:08,575 - __main__ - INFO - Basic scenario: PASSED
+2025-09-17 21:41:08,575 - __main__ - INFO -    Optimization: PASSED (8/8 trains scheduled)
+2025-09-17 21:41:08,575 - __main__ - INFO -    Train scores: PASSED
+2025-09-17 21:41:08,575 - __main__ - INFO -    Time: 4.14s
+2025-09-17 21:41:08,577 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-17 21:41:08,577 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:41:08,577 - __main__ - INFO - 
+OVERALL TEST SUITE: PASSED
+2025-09-17 21:41:08,577 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 21:41:08,577 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 21:48:18,340 - __main__ - INFO - LLM Enabled: False
+2025-09-17 21:48:18,340 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 21:48:18,340 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:48:20,391 - __main__ - INFO - API is healthy and running
+2025-09-17 21:48:20,391 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:48:20,739 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:48:20,740 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:48:20,740 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 21:48:20,740 - __main__ - INFO - ============================================================
+2025-09-17 21:48:20,740 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 21:48:20,741 - __main__ - INFO - ============================================================
+2025-09-17 21:48:20,741 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 21:48:20,741 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:48:20,743 - __main__ - INFO - API is healthy and running
+2025-09-17 21:48:20,743 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:48:20,806 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:48:20,806 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:48:20,806 - __main__ - INFO - 
+Checking system status...
+2025-09-17 21:48:20,811 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-17 21:48:20,811 - __main__ - INFO - 
+========================================
+2025-09-17 21:48:20,812 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 21:48:20,812 - __main__ - INFO - ========================================
+2025-09-17 21:48:20,812 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 21:48:20,874 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:48:20,940 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:48:20,940 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 21:48:20,940 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 21:48:25,100 - __main__ - INFO - Schedule generated in 4.16 seconds
+2025-09-17 21:48:25,100 - __main__ - INFO - Results: 8 available, 8 needed
+2025-09-17 21:48:25,100 - __main__ - INFO - Optimization score: 1.0
+2025-09-17 21:48:25,100 - __main__ - INFO - Final Schedule:
+2025-09-17 21:48:25,101 - __main__ - INFO - Train TR116 -> Bay 1, Position head, Score: -10.0
+2025-09-17 21:48:25,101 - __main__ - INFO - Train TR119 -> Bay 2, Position tail, Score: -10.0
+2025-09-17 21:48:25,101 - __main__ - INFO - Train TR101 -> Bay 3, Position middle, Score: -10.0
+2025-09-17 21:48:25,101 - __main__ - INFO - Train TR103 -> Bay 4, Position head, Score: -10.0
+2025-09-17 21:48:25,101 - __main__ - INFO - Train TR107 -> Bay 5, Position tail, Score: -10.0
+2025-09-17 21:48:25,101 - __main__ - INFO - Train TR110 -> Bay 1, Position middle, Score: -10.0
+2025-09-17 21:48:25,101 - __main__ - INFO - Train TR114 -> Bay 2, Position head, Score: -10.0
+2025-09-17 21:48:25,101 - __main__ - INFO - Train TR123 -> Bay 3, Position tail, Score: -10.0
+2025-09-17 21:48:25,103 - __main__ - INFO - Average train score: 0.00
+2025-09-17 21:48:25,103 - __main__ - WARNING - BASIC SCENARIO: PASSED - Required trains scheduled (score threshold not met)
+2025-09-17 21:48:25,103 - __main__ - INFO - 
+========================================
+2025-09-17 21:48:25,103 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 21:48:25,103 - __main__ - INFO - ========================================
+2025-09-17 21:48:25,103 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 21:48:25,103 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-17 21:48:25,103 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-17 21:48:25,104 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-17 21:48:25,104 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-17 21:48:25,104 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-17 21:48:25,104 - __main__ - INFO - 
+========================================
+2025-09-17 21:48:25,104 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 21:48:25,104 - __main__ - INFO - ========================================
+2025-09-17 21:48:25,104 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 21:48:25,104 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-17 21:48:25,105 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-17 21:48:25,105 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:48:25,105 - __main__ - INFO - 
+============================================================
+2025-09-17 21:48:25,105 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 21:48:25,105 - __main__ - INFO - ============================================================
+2025-09-17 21:48:25,105 - __main__ - INFO - Basic scenario: PASSED
+2025-09-17 21:48:25,105 - __main__ - INFO -    Optimization: PASSED (8/8 trains scheduled)
+2025-09-17 21:48:25,105 - __main__ - INFO -    Train scores: FAILED
+2025-09-17 21:48:25,105 - __main__ - INFO -    Time: 4.16s
+2025-09-17 21:48:25,105 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-17 21:48:25,105 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:48:25,106 - __main__ - INFO - 
+OVERALL TEST SUITE: PASSED
+2025-09-17 21:48:25,106 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 21:48:25,106 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 21:53:55,416 - __main__ - INFO - LLM Enabled: False
+2025-09-17 21:53:55,416 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 21:53:55,417 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:53:57,476 - __main__ - INFO - API is healthy and running
+2025-09-17 21:53:57,476 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:53:57,813 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:53:57,813 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:53:57,813 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 21:53:57,813 - __main__ - INFO - ============================================================
+2025-09-17 21:53:57,813 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 21:53:57,813 - __main__ - INFO - ============================================================
+2025-09-17 21:53:57,813 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 21:53:57,820 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 21:53:57,821 - __main__ - INFO - API is healthy and running
+2025-09-17 21:53:57,822 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 21:53:57,891 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:53:57,892 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 21:53:57,892 - __main__ - INFO - 
+Checking system status...
+2025-09-17 21:53:57,894 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-17 21:53:57,894 - __main__ - INFO - 
+========================================
+2025-09-17 21:53:57,894 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 21:53:57,894 - __main__ - INFO - ========================================
+2025-09-17 21:53:57,894 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 21:53:57,956 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:53:58,024 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 21:53:58,025 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 21:53:58,025 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 21:54:02,165 - __main__ - INFO - Schedule generated in 4.14 seconds
+2025-09-17 21:54:02,165 - __main__ - INFO - Results: 8 available, 8 needed
+2025-09-17 21:54:02,165 - __main__ - INFO - Optimization score: 1.0
+2025-09-17 21:54:02,165 - __main__ - INFO - Final Schedule:
+2025-09-17 21:54:02,165 - __main__ - INFO - Train TR116 -> Bay 1, Position head, Score: -10.0
+2025-09-17 21:54:02,165 - __main__ - INFO - Train TR119 -> Bay 2, Position tail, Score: -10.0
+2025-09-17 21:54:02,166 - __main__ - INFO - Train TR101 -> Bay 3, Position middle, Score: -10.0
+2025-09-17 21:54:02,166 - __main__ - INFO - Train TR103 -> Bay 4, Position head, Score: -10.0
+2025-09-17 21:54:02,166 - __main__ - INFO - Train TR107 -> Bay 5, Position tail, Score: -10.0
+2025-09-17 21:54:02,166 - __main__ - INFO - Train TR110 -> Bay 1, Position middle, Score: -10.0
+2025-09-17 21:54:02,166 - __main__ - INFO - Train TR114 -> Bay 2, Position head, Score: -10.0
+2025-09-17 21:54:02,166 - __main__ - INFO - Train TR123 -> Bay 3, Position tail, Score: -10.0
+2025-09-17 21:54:02,166 - __main__ - INFO - Average train score: 0.00
+2025-09-17 21:54:02,167 - __main__ - WARNING - BASIC SCENARIO: PASSED - Required trains scheduled (score threshold not met)
+2025-09-17 21:54:02,167 - __main__ - INFO - 
+========================================
+2025-09-17 21:54:02,167 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 21:54:02,167 - __main__ - INFO - ========================================
+2025-09-17 21:54:02,167 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 21:54:02,167 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-17 21:54:02,167 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-17 21:54:02,168 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-17 21:54:02,168 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-17 21:54:02,168 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-17 21:54:02,168 - __main__ - INFO - 
+========================================
+2025-09-17 21:54:02,168 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 21:54:02,168 - __main__ - INFO - ========================================
+2025-09-17 21:54:02,168 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 21:54:02,169 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-17 21:54:02,169 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-17 21:54:02,169 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:54:02,169 - __main__ - INFO - 
+============================================================
+2025-09-17 21:54:02,169 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 21:54:02,169 - __main__ - INFO - ============================================================
+2025-09-17 21:54:02,170 - __main__ - INFO - Basic scenario: PASSED
+2025-09-17 21:54:02,170 - __main__ - INFO -    Optimization: PASSED (8/8 trains scheduled)
+2025-09-17 21:54:02,170 - __main__ - INFO -    Train scores: FAILED
+2025-09-17 21:54:02,170 - __main__ - INFO -    Time: 4.14s
+2025-09-17 21:54:02,170 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-17 21:54:02,170 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 21:54:02,170 - __main__ - INFO - 
+OVERALL TEST SUITE: PASSED
+2025-09-17 21:54:02,170 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 21:54:02,172 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-17 22:05:58,449 - __main__ - INFO - LLM Enabled: False
+2025-09-17 22:05:58,449 - __main__ - INFO - Running initial diagnostics...
+2025-09-17 22:05:58,449 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 22:06:00,514 - __main__ - INFO - API is healthy and running
+2025-09-17 22:06:00,514 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 22:06:00,572 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 22:06:00,572 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 22:06:00,572 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-17 22:06:00,572 - __main__ - INFO - ============================================================
+2025-09-17 22:06:00,572 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-17 22:06:00,572 - __main__ - INFO - ============================================================
+2025-09-17 22:06:00,572 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-17 22:06:00,580 - __main__ - INFO - Running data loader diagnostics...
+2025-09-17 22:06:00,582 - __main__ - INFO - API is healthy and running
+2025-09-17 22:06:00,582 - __main__ - INFO - API connectivity: GOOD
+2025-09-17 22:06:00,641 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 22:06:00,641 - __main__ - INFO - Data loader: HEALTHY
+2025-09-17 22:06:00,648 - __main__ - INFO - 
+Checking system status...
+2025-09-17 22:06:00,650 - __main__ - INFO - System status: {'status': 'ready', 'last_schedule_time': '2025-09-17T22:05:23.408098', 'eligible_trains': 8, 'schedule_generated': 8}
+2025-09-17 22:06:00,650 - __main__ - INFO - 
+========================================
+2025-09-17 22:06:00,651 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-17 22:06:00,651 - __main__ - INFO - ========================================
+2025-09-17 22:06:00,651 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-17 22:06:00,714 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 22:06:00,789 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-17 22:06:00,790 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-17 22:06:00,790 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-17 22:06:04,910 - __main__ - INFO - Schedule generated in 4.12 seconds
+2025-09-17 22:06:04,910 - __main__ - INFO - Results: 8 available, 8 needed
+2025-09-17 22:06:04,910 - __main__ - INFO - Optimization score: 1.0
+2025-09-17 22:06:04,910 - __main__ - INFO - Final Schedule:
+2025-09-17 22:06:04,911 - __main__ - INFO - Train TR116 -> Bay 1, Position head, Score: 0.5700000000000001
+2025-09-17 22:06:04,911 - __main__ - INFO - Train TR119 -> Bay 2, Position tail, Score: 0.67
+2025-09-17 22:06:04,911 - __main__ - INFO - Train TR101 -> Bay 3, Position middle, Score: 0.75
+2025-09-17 22:06:04,911 - __main__ - INFO - Train TR103 -> Bay 4, Position head, Score: 0.8200000000000001
+2025-09-17 22:06:04,911 - __main__ - INFO - Train TR107 -> Bay 5, Position tail, Score: 0.59
+2025-09-17 22:06:04,911 - __main__ - INFO - Train TR110 -> Bay 1, Position middle, Score: 0.89
+2025-09-17 22:06:04,911 - __main__ - INFO - Train TR114 -> Bay 2, Position head, Score: 0.79
+2025-09-17 22:06:04,911 - __main__ - INFO - Train TR123 -> Bay 3, Position tail, Score: 0.77
+2025-09-17 22:06:04,912 - __main__ - INFO - Average train score: 0.73
+2025-09-17 22:06:04,912 - __main__ - INFO - BASIC SCENARIO: PASSED - Good optimization and scores
+2025-09-17 22:06:04,912 - __main__ - INFO - 
+========================================
+2025-09-17 22:06:04,912 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-17 22:06:04,912 - __main__ - INFO - ========================================
+2025-09-17 22:06:04,912 - __main__ - INFO - Running edge case scenarios...
+2025-09-17 22:06:04,912 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-17 22:06:04,912 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-17 22:06:04,912 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-17 22:06:04,913 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-17 22:06:04,913 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-17 22:06:04,913 - __main__ - INFO - 
+========================================
+2025-09-17 22:06:04,913 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-17 22:06:04,913 - __main__ - INFO - ========================================
+2025-09-17 22:06:04,913 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-17 22:06:04,914 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-17 22:06:04,914 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-17 22:06:04,914 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 22:06:04,914 - __main__ - INFO - 
+============================================================
+2025-09-17 22:06:04,914 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-17 22:06:04,914 - __main__ - INFO - ============================================================
+2025-09-17 22:06:04,914 - __main__ - INFO - Basic scenario: PASSED
+2025-09-17 22:06:04,914 - __main__ - INFO -    Optimization: PASSED (8/8 trains scheduled)
+2025-09-17 22:06:04,914 - __main__ - INFO -    Train scores: PASSED
+2025-09-17 22:06:04,914 - __main__ - INFO -    Time: 4.12s
+2025-09-17 22:06:04,915 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-17 22:06:04,915 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-17 22:06:04,915 - __main__ - INFO - 
+OVERALL TEST SUITE: PASSED
+2025-09-17 22:06:04,915 - __main__ - INFO - 
+Test suite completed!
+2025-09-17 22:06:04,915 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-18 09:32:26,586 - __main__ - INFO - LLM Enabled: False
+2025-09-18 09:32:26,618 - __main__ - INFO - Running initial diagnostics...
+2025-09-18 09:32:26,619 - __main__ - INFO - Running data loader diagnostics...
+2025-09-18 09:32:28,690 - __main__ - INFO - API is healthy and running
+2025-09-18 09:32:28,691 - __main__ - INFO - API connectivity: GOOD
+2025-09-18 09:32:30,589 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-18 09:32:30,589 - __main__ - INFO - Data loader: HEALTHY
+2025-09-18 09:32:30,589 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-18 09:32:30,589 - __main__ - INFO - ============================================================
+2025-09-18 09:32:30,590 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-18 09:32:30,590 - __main__ - INFO - ============================================================
+2025-09-18 09:32:30,590 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-18 09:32:30,590 - __main__ - INFO - Running data loader diagnostics...
+2025-09-18 09:32:30,593 - __main__ - INFO - API is healthy and running
+2025-09-18 09:32:30,594 - __main__ - INFO - API connectivity: GOOD
+2025-09-18 09:32:30,699 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-18 09:32:30,700 - __main__ - INFO - Data loader: HEALTHY
+2025-09-18 09:32:30,700 - __main__ - INFO - 
+Checking system status...
+2025-09-18 09:32:30,703 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-18 09:32:30,703 - __main__ - INFO - 
+========================================
+2025-09-18 09:32:30,703 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-18 09:32:30,703 - __main__ - INFO - ========================================
+2025-09-18 09:32:30,703 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-18 09:32:30,812 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-18 09:32:30,934 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-18 09:32:30,934 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-18 09:32:30,934 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-18 09:32:35,241 - __main__ - INFO - Schedule generated in 4.31 seconds
+2025-09-18 09:32:35,242 - __main__ - INFO - Results: 8 available, 8 needed
+2025-09-18 09:32:35,242 - __main__ - INFO - Optimization score: 1.0
+2025-09-18 09:32:35,243 - __main__ - INFO - Final Schedule:
+2025-09-18 09:32:35,243 - __main__ - INFO - Train TR116 -> Bay 1, Position head, Score: 0.8300000000000001
+2025-09-18 09:32:35,243 - __main__ - INFO - Train TR119 -> Bay 2, Position tail, Score: 0.5
+2025-09-18 09:32:35,245 - __main__ - INFO - Train TR101 -> Bay 3, Position middle, Score: 0.98
+2025-09-18 09:32:35,246 - __main__ - INFO - Train TR103 -> Bay 4, Position head, Score: 0.55
+2025-09-18 09:32:35,246 - __main__ - INFO - Train TR107 -> Bay 5, Position tail, Score: 0.71
+2025-09-18 09:32:35,247 - __main__ - INFO - Train TR110 -> Bay 1, Position middle, Score: 0.55
+2025-09-18 09:32:35,247 - __main__ - INFO - Train TR114 -> Bay 2, Position head, Score: 0.61
+2025-09-18 09:32:35,247 - __main__ - INFO - Train TR123 -> Bay 3, Position tail, Score: 0.86
+2025-09-18 09:32:35,248 - __main__ - INFO - Average train score: 0.70
+2025-09-18 09:32:35,248 - __main__ - INFO - BASIC SCENARIO: PASSED - Good optimization and scores
+2025-09-18 09:32:35,249 - __main__ - INFO - 
+========================================
+2025-09-18 09:32:35,249 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-18 09:32:35,249 - __main__ - INFO - ========================================
+2025-09-18 09:32:35,251 - __main__ - INFO - Running edge case scenarios...
+2025-09-18 09:32:35,251 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-18 09:32:35,252 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-18 09:32:35,253 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-18 09:32:35,254 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-18 09:32:35,254 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-18 09:32:35,255 - __main__ - INFO - 
+========================================
+2025-09-18 09:32:35,255 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-18 09:32:35,256 - __main__ - INFO - ========================================
+2025-09-18 09:32:35,256 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-18 09:32:35,256 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-18 09:32:35,257 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-18 09:32:35,257 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-18 09:32:35,257 - __main__ - INFO - 
+============================================================
+2025-09-18 09:32:35,258 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-18 09:32:35,258 - __main__ - INFO - ============================================================
+2025-09-18 09:32:35,259 - __main__ - INFO - Basic scenario: PASSED
+2025-09-18 09:32:35,260 - __main__ - INFO -    Optimization: PASSED (8/8 trains scheduled)
+2025-09-18 09:32:35,261 - __main__ - INFO -    Train scores: PASSED
+2025-09-18 09:32:35,261 - __main__ - INFO -    Time: 4.31s
+2025-09-18 09:32:35,262 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-18 09:32:35,262 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-18 09:32:35,263 - __main__ - INFO - 
+OVERALL TEST SUITE: PASSED
+2025-09-18 09:32:35,263 - __main__ - INFO - 
+Test suite completed!
+2025-09-18 09:32:35,264 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-18 15:24:14,924 - __main__ - INFO - LLM Enabled: False
+2025-09-18 15:24:14,924 - __main__ - INFO - Running initial diagnostics...
+2025-09-18 15:24:14,924 - __main__ - INFO - Running data loader diagnostics...
+2025-09-18 15:24:16,980 - __main__ - INFO - API is healthy and running
+2025-09-18 15:24:16,981 - __main__ - INFO - API connectivity: GOOD
+2025-09-18 15:24:17,514 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-18 15:24:17,515 - __main__ - INFO - Data loader: HEALTHY
+2025-09-18 15:24:17,515 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-18 15:24:17,515 - __main__ - INFO - ============================================================
+2025-09-18 15:24:17,515 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-18 15:24:17,515 - __main__ - INFO - ============================================================
+2025-09-18 15:24:17,515 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-18 15:24:17,515 - __main__ - INFO - Running data loader diagnostics...
+2025-09-18 15:24:17,518 - __main__ - INFO - API is healthy and running
+2025-09-18 15:24:17,518 - __main__ - INFO - API connectivity: GOOD
+2025-09-18 15:24:17,592 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-18 15:24:17,592 - __main__ - INFO - Data loader: HEALTHY
+2025-09-18 15:24:17,593 - __main__ - INFO - 
+Checking system status...
+2025-09-18 15:24:17,595 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-18 15:24:17,596 - __main__ - INFO - 
+========================================
+2025-09-18 15:24:17,596 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-18 15:24:17,596 - __main__ - INFO - ========================================
+2025-09-18 15:24:17,596 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-18 15:24:17,667 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-18 15:24:17,742 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-18 15:24:17,742 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-18 15:24:17,743 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-18 15:24:21,929 - __main__ - INFO - Schedule generated in 4.19 seconds
+2025-09-18 15:24:21,930 - __main__ - INFO - Results: 8 available, 8 needed
+2025-09-18 15:24:21,930 - __main__ - INFO - Optimization score: 1.0
+2025-09-18 15:24:21,930 - __main__ - INFO - Final Schedule:
+2025-09-18 15:24:21,930 - __main__ - INFO - Train TR116 -> Bay 1, Position head, Score: 0.67
+2025-09-18 15:24:21,930 - __main__ - INFO - Train TR119 -> Bay 2, Position tail, Score: 0.94
+2025-09-18 15:24:21,930 - __main__ - INFO - Train TR101 -> Bay 3, Position middle, Score: 0.55
+2025-09-18 15:24:21,931 - __main__ - INFO - Train TR103 -> Bay 4, Position head, Score: 0.5700000000000001
+2025-09-18 15:24:21,931 - __main__ - INFO - Train TR107 -> Bay 5, Position tail, Score: 0.7
+2025-09-18 15:24:21,931 - __main__ - INFO - Train TR110 -> Bay 1, Position middle, Score: 0.59
+2025-09-18 15:24:21,931 - __main__ - INFO - Train TR114 -> Bay 2, Position head, Score: 0.96
+2025-09-18 15:24:21,931 - __main__ - INFO - Train TR123 -> Bay 3, Position tail, Score: 0.99
+2025-09-18 15:24:21,931 - __main__ - INFO - Average train score: 0.75
+2025-09-18 15:24:21,931 - __main__ - INFO - BASIC SCENARIO: PASSED - Good optimization and scores
+2025-09-18 15:24:21,931 - __main__ - INFO - 
+========================================
+2025-09-18 15:24:21,932 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-18 15:24:21,932 - __main__ - INFO - ========================================
+2025-09-18 15:24:21,932 - __main__ - INFO - Running edge case scenarios...
+2025-09-18 15:24:21,932 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-18 15:24:21,932 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-18 15:24:21,932 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-18 15:24:21,932 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-18 15:24:21,933 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-18 15:24:21,933 - __main__ - INFO - 
+========================================
+2025-09-18 15:24:21,933 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-18 15:24:21,933 - __main__ - INFO - ========================================
+2025-09-18 15:24:21,933 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-18 15:24:21,934 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-18 15:24:21,934 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-18 15:24:21,934 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-18 15:24:21,934 - __main__ - INFO - 
+============================================================
+2025-09-18 15:24:21,935 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-18 15:24:21,935 - __main__ - INFO - ============================================================
+2025-09-18 15:24:21,935 - __main__ - INFO - Basic scenario: PASSED
+2025-09-18 15:24:21,935 - __main__ - INFO -    Optimization: PASSED (8/8 trains scheduled)
+2025-09-18 15:24:21,935 - __main__ - INFO -    Train scores: PASSED
+2025-09-18 15:24:21,937 - __main__ - INFO -    Time: 4.19s
+2025-09-18 15:24:21,937 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-18 15:24:21,937 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-18 15:24:21,937 - __main__ - INFO - 
+OVERALL TEST SUITE: PASSED
+2025-09-18 15:24:21,938 - __main__ - INFO - 
+Test suite completed!
+2025-09-18 15:24:21,938 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-19 01:21:13,904 - __main__ - INFO - LLM Enabled: False
+2025-09-19 01:21:13,946 - __main__ - INFO - Running initial diagnostics...
+2025-09-19 01:21:13,946 - __main__ - INFO - Running data loader diagnostics...
+2025-09-19 01:21:15,992 - __main__ - INFO - API is healthy and running
+2025-09-19 01:21:15,992 - __main__ - INFO - API connectivity: GOOD
+2025-09-19 01:21:16,446 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-19 01:21:16,446 - __main__ - INFO - Data loader: HEALTHY
+2025-09-19 01:21:16,446 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-19 01:21:16,446 - __main__ - INFO - ============================================================
+2025-09-19 01:21:16,446 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-19 01:21:16,446 - __main__ - INFO - ============================================================
+2025-09-19 01:21:16,446 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-19 01:21:16,446 - __main__ - INFO - Running data loader diagnostics...
+2025-09-19 01:21:16,455 - __main__ - INFO - API is healthy and running
+2025-09-19 01:21:16,455 - __main__ - INFO - API connectivity: GOOD
+2025-09-19 01:21:16,547 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-19 01:21:16,547 - __main__ - INFO - Data loader: HEALTHY
+2025-09-19 01:21:16,547 - __main__ - INFO - 
+Checking system status...
+2025-09-19 01:21:16,556 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-19 01:21:16,557 - __main__ - INFO - 
+========================================
+2025-09-19 01:21:16,557 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-19 01:21:16,557 - __main__ - INFO - ========================================
+2025-09-19 01:21:16,557 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-19 01:21:16,620 - __main__ - INFO - Data loader is working. Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-19 01:21:16,700 - __main__ - INFO - Available dates: ['01-09-2025', '02-09-2025', '03-09-2025', '04-09-2025', '05-09-2025', '06-09-2025', '07-09-2025']
+2025-09-19 01:21:16,700 - __main__ - INFO - Using first available date from dataset: 01-09-2025
+2025-09-19 01:21:16,700 - __main__ - INFO - Sending request with date: 01-09-2025
+2025-09-19 01:21:20,853 - __main__ - INFO - Schedule generated in 4.15 seconds
+2025-09-19 01:21:20,853 - __main__ - INFO - Results: 8 available, 8 needed
+2025-09-19 01:21:20,854 - __main__ - INFO - Optimization score: 1.0
+2025-09-19 01:21:20,854 - __main__ - INFO - Final Schedule:
+2025-09-19 01:21:20,854 - __main__ - INFO - Train TR116 -> Bay 1, Position head, Score: 0.86
+2025-09-19 01:21:20,854 - __main__ - INFO - Train TR119 -> Bay 2, Position tail, Score: 0.88
+2025-09-19 01:21:20,854 - __main__ - INFO - Train TR101 -> Bay 3, Position middle, Score: 0.74
+2025-09-19 01:21:20,854 - __main__ - INFO - Train TR103 -> Bay 4, Position head, Score: 0.77
+2025-09-19 01:21:20,854 - __main__ - INFO - Train TR107 -> Bay 5, Position tail, Score: 0.54
+2025-09-19 01:21:20,854 - __main__ - INFO - Train TR110 -> Bay 1, Position middle, Score: 0.89
+2025-09-19 01:21:20,855 - __main__ - INFO - Train TR114 -> Bay 2, Position head, Score: 0.5
+2025-09-19 01:21:20,855 - __main__ - INFO - Train TR123 -> Bay 3, Position tail, Score: 0.86
+2025-09-19 01:21:20,855 - __main__ - INFO - Average train score: 0.76
+2025-09-19 01:21:20,855 - __main__ - INFO - BASIC SCENARIO: PASSED - Good optimization and scores
+2025-09-19 01:21:20,855 - __main__ - INFO - 
+========================================
+2025-09-19 01:21:20,855 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-19 01:21:20,856 - __main__ - INFO - ========================================
+2025-09-19 01:21:20,856 - __main__ - INFO - Running edge case scenarios...
+2025-09-19 01:21:20,857 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-19 01:21:20,857 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-19 01:21:20,857 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-19 01:21:20,857 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-19 01:21:20,857 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-19 01:21:20,857 - __main__ - INFO - 
+========================================
+2025-09-19 01:21:20,858 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-19 01:21:20,858 - __main__ - INFO - ========================================
+2025-09-19 01:21:20,858 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-19 01:21:20,858 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-19 01:21:20,858 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-19 01:21:20,858 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-19 01:21:20,859 - __main__ - INFO - 
+============================================================
+2025-09-19 01:21:20,859 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-19 01:21:20,859 - __main__ - INFO - ============================================================
+2025-09-19 01:21:20,859 - __main__ - INFO - Basic scenario: PASSED
+2025-09-19 01:21:20,859 - __main__ - INFO -    Optimization: PASSED (8/8 trains scheduled)
+2025-09-19 01:21:20,859 - __main__ - INFO -    Train scores: PASSED
+2025-09-19 01:21:20,859 - __main__ - INFO -    Time: 4.15s
+2025-09-19 01:21:20,859 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-19 01:21:20,859 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-19 01:21:20,859 - __main__ - INFO - 
+OVERALL TEST SUITE: PASSED
+2025-09-19 01:21:20,860 - __main__ - INFO - 
+Test suite completed!
+2025-09-19 01:21:20,860 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-19 02:39:08,398 - __main__ - INFO - LLM Enabled: False
+2025-09-19 02:39:08,436 - __main__ - INFO - Running initial diagnostics...
+2025-09-19 02:39:08,436 - __main__ - INFO - Running data loader diagnostics...
+2025-09-19 02:39:10,474 - __main__ - INFO - API is healthy and running
+2025-09-19 02:39:10,474 - __main__ - INFO - API connectivity: GOOD
+2025-09-19 02:39:13,466 - __main__ - INFO - Data loader is working. Available dates: []
+2025-09-19 02:39:13,466 - __main__ - INFO - Data loader: HEALTHY
+2025-09-19 02:39:13,466 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-19 02:39:13,467 - __main__ - INFO - ============================================================
+2025-09-19 02:39:13,467 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-19 02:39:13,467 - __main__ - INFO - ============================================================
+2025-09-19 02:39:13,467 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-19 02:39:13,468 - __main__ - INFO - Running data loader diagnostics...
+2025-09-19 02:39:13,470 - __main__ - INFO - API is healthy and running
+2025-09-19 02:39:13,470 - __main__ - INFO - API connectivity: GOOD
+2025-09-19 02:39:14,319 - __main__ - INFO - Data loader is working. Available dates: []
+2025-09-19 02:39:14,319 - __main__ - INFO - Data loader: HEALTHY
+2025-09-19 02:39:14,319 - __main__ - INFO - 
+Checking system status...
+2025-09-19 02:39:14,322 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-19 02:39:14,322 - __main__ - INFO - 
+========================================
+2025-09-19 02:39:14,322 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-19 02:39:14,322 - __main__ - INFO - ========================================
+2025-09-19 02:39:14,322 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-19 02:39:14,994 - __main__ - INFO - Data loader is working. Available dates: []
+2025-09-19 02:39:15,532 - __main__ - INFO - Available dates: []
+2025-09-19 02:39:15,532 - __main__ - ERROR - No available dates found in dataset
+2025-09-19 02:39:15,532 - __main__ - INFO - 
+========================================
+2025-09-19 02:39:15,532 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-19 02:39:15,533 - __main__ - INFO - ========================================
+2025-09-19 02:39:15,533 - __main__ - INFO - Running edge case scenarios...
+2025-09-19 02:39:15,533 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-19 02:39:15,533 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-19 02:39:15,534 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-19 02:39:15,534 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-19 02:39:15,534 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-19 02:39:15,534 - __main__ - INFO - 
+========================================
+2025-09-19 02:39:15,534 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-19 02:39:15,535 - __main__ - INFO - ========================================
+2025-09-19 02:39:15,535 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-19 02:39:15,535 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-19 02:39:15,535 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-19 02:39:15,535 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-19 02:39:15,536 - __main__ - INFO - 
+============================================================
+2025-09-19 02:39:15,536 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-19 02:39:15,536 - __main__ - INFO - ============================================================
+2025-09-19 02:39:15,536 - __main__ - ERROR - Basic scenario: FAILED - No available dates found in dataset
+2025-09-19 02:39:15,536 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-19 02:39:15,537 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-19 02:39:15,537 - __main__ - INFO - 
+OVERALL TEST SUITE: FAILED
+2025-09-19 02:39:15,537 - __main__ - INFO - 
+Test suite completed!
+2025-09-19 02:39:15,537 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
+2025-09-19 02:45:28,768 - __main__ - INFO - LLM Enabled: False
+2025-09-19 02:45:28,768 - __main__ - INFO - Running initial diagnostics...
+2025-09-19 02:45:28,768 - __main__ - INFO - Running data loader diagnostics...
+2025-09-19 02:45:30,826 - __main__ - INFO - API is healthy and running
+2025-09-19 02:45:30,826 - __main__ - INFO - API connectivity: GOOD
+2025-09-19 02:45:31,837 - __main__ - INFO - Data loader is working. Available dates: []
+2025-09-19 02:45:31,837 - __main__ - INFO - Data loader: HEALTHY
+2025-09-19 02:45:31,837 - __main__ - INFO - Running tests WITHOUT LLM (performance mode)
+2025-09-19 02:45:31,837 - __main__ - INFO - ============================================================
+2025-09-19 02:45:31,837 - __main__ - INFO - Starting RailSync Comprehensive Test Suite (LLM: DISABLED)
+2025-09-19 02:45:31,837 - __main__ - INFO - ============================================================
+2025-09-19 02:45:31,837 - __main__ - INFO - 
+Running system diagnostics...
+2025-09-19 02:45:31,837 - __main__ - INFO - Running data loader diagnostics...
+2025-09-19 02:45:31,837 - __main__ - INFO - API is healthy and running
+2025-09-19 02:45:31,837 - __main__ - INFO - API connectivity: GOOD
+2025-09-19 02:45:32,433 - __main__ - INFO - Data loader is working. Available dates: []
+2025-09-19 02:45:32,433 - __main__ - INFO - Data loader: HEALTHY
+2025-09-19 02:45:32,433 - __main__ - INFO - 
+Checking system status...
+2025-09-19 02:45:32,433 - __main__ - INFO - System status: {'status': 'idle', 'message': 'No schedule generated yet'}
+2025-09-19 02:45:32,433 - __main__ - INFO - 
+========================================
+2025-09-19 02:45:32,433 - __main__ - INFO - RUNNING BASIC SCENARIO
+2025-09-19 02:45:32,433 - __main__ - INFO - ========================================
+2025-09-19 02:45:32,433 - __main__ - INFO - Running basic scenario (LLM: DISABLED)...
+2025-09-19 02:45:32,968 - __main__ - INFO - Data loader is working. Available dates: []
+2025-09-19 02:45:33,496 - __main__ - INFO - Available dates: []
+2025-09-19 02:45:33,496 - __main__ - ERROR - No available dates found in dataset
+2025-09-19 02:45:33,496 - __main__ - INFO - 
+========================================
+2025-09-19 02:45:33,496 - __main__ - INFO - RUNNING EDGE CASE TESTS
+2025-09-19 02:45:33,496 - __main__ - INFO - ========================================
+2025-09-19 02:45:33,496 - __main__ - INFO - Running edge case scenarios...
+2025-09-19 02:45:33,496 - __main__ - INFO - Edge case: No trains needed scenario - PASSED
+2025-09-19 02:45:33,496 - __main__ - INFO - Edge case: Maximum capacity scenario - PASSED
+2025-09-19 02:45:33,496 - __main__ - INFO - Edge case: Limited cleaning bays scenario - PASSED
+2025-09-19 02:45:33,496 - __main__ - INFO - Edge case: Maintenance conflict scenario - PASSED
+2025-09-19 02:45:33,496 - __main__ - INFO - Edge case scenarios completed: 4 passed, 0 failed
+2025-09-19 02:45:33,496 - __main__ - INFO - 
+========================================
+2025-09-19 02:45:33,496 - __main__ - INFO - RUNNING STRESS TEST
+2025-09-19 02:45:33,496 - __main__ - INFO - ========================================
+2025-09-19 02:45:33,496 - __main__ - INFO - Running stress test with 2 iterations...
+2025-09-19 02:45:33,496 - __main__ - INFO - Stress test iteration 1/2 - PASSED
+2025-09-19 02:45:33,496 - __main__ - INFO - Stress test iteration 2/2 - PASSED
+2025-09-19 02:45:33,496 - __main__ - INFO - Stress test completed: 2 successful, 0 failed, avg time: 1.50s
+2025-09-19 02:45:33,496 - __main__ - INFO - 
+============================================================
+2025-09-19 02:45:33,496 - __main__ - INFO - TEST SUITE SUMMARY
+2025-09-19 02:45:33,496 - __main__ - INFO - ============================================================
+2025-09-19 02:45:33,511 - __main__ - ERROR - Basic scenario: FAILED - No available dates found in dataset
+2025-09-19 02:45:33,511 - __main__ - INFO - Edge cases: 4 passed, 0 failed
+2025-09-19 02:45:33,511 - __main__ - INFO - Stress test: 2 successful, 0 failed, avg time: 1.50s
+2025-09-19 02:45:33,511 - __main__ - INFO - 
+OVERALL TEST SUITE: FAILED
+2025-09-19 02:45:33,512 - __main__ - INFO - 
+Test suite completed!
+2025-09-19 02:45:33,512 - __main__ - INFO - 
+LLM is disabled. Set LLM_ENABLED=True to test with LLM capabilities
